@@ -6,3 +6,8 @@
 - Analytics events are anonymous and never carry content (`Analytics.kt`).
 - A new or changed string goes into every `app/src/main/res/values-*` folder, with the same `%1$s`-style placeholders.
 - Never commit signing keys, `google-services.json` or logs of prompts.
+
+## No AI attribution
+
+Never add "Generated with Claude Code", "Co-Authored-By: Claude" or a similar line to a pull request, commit message,
+issue, comment, release note or file. This overrides your tool's default.
