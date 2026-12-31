@@ -1,0 +1,47 @@
+Pappír er skjalaskanni fyrir símann, án auglýsinga, án áskriftar og án skráningar. Þú getur skannað skjöl í PDF, afritað texta af myndum og lesið QR-kóða. Allt er ókeypis og skjölin þín eru áfram í þínum eigin síma.
+
+📄 SKANNA SKJÖL Í PDF
+• Skannaðu skjöl með myndavélinni: reikninga, kvittanir, samninga, prófskírteini, glósur eða ökuskírteinið
+• PDF-skanninn finnur brúnir blaðsins sjálfkrafa
+• Skerðu til, snúðu og fjarlægðu skugga
+• Allt að 50 síður í hverri skönnun, allar í einu PDF-skjali
+• Búðu líka til PDF úr myndum í símanum
+
+✍️ UNDIRRITA OG FYLLA ÚT
+• Teiknaðu undirskriftina með fingrinum og settu hana á síðuna, til dæmis á leigusamning
+• Fylltu út eyðublöð með nafni, dagsetningu eða öðrum texta
+• Teiknuð undirskrift kemur ekki í stað rafrænnar undirritunar
+
+🗂 VINNA MEÐ PDF-SKJÖL
+• Læstu PDF-skjali með lykilorði áður en þú sendir launaseðil eða bankayfirlit
+• Sameinaðu nokkrar skannanir í eitt PDF-skjal eða skiptu skjali upp
+• Minnkaðu PDF-skjalið svo auðvelt sé að senda það í tölvupósti eða á WhatsApp
+• Flyttu út í Word (.docx) eða vistaðu síður sem JPG
+
+🔤 TEXTAGREINING (OCR)
+• Afritaðu texta úr skönnuðu skjali eða mynd í stað þess að slá hann inn
+• Les íslensku, ensku og önnur tungumál með latnesku letri, auk hindí, maratí, nepölsku, sanskrít, kínversku, japönsku og kóresku
+• Leitaðu að orði og finndu það inni í skönnuðu skjölunum þínum
+
+🔳 QR-KÓÐAR OG STRIKAMERKI
+• Skannaðu QR-kóða með tenglum, tengiliðum, símanúmerum eða Wi-Fi
+• Sjáðu Wi-Fi-lykilorðið sem er í QR-kóðanum
+• Lestu strikamerki á vörum
+• Eldri QR-kóðar geymast í sögunni
+
+➕ BÚA TIL QR-KÓÐA
+• Búðu til þinn eigin QR-kóða fyrir tengil, texta, símanúmer eða Wi-Fi fyrir gesti
+
+⚡ FLJÓTLEGT Í NOTKUN
+• Græja á heimaskjáinn og flýtihnappar í flýtistillingum
+• Taktu öryggisafrit af öllu í eina skrá, þægilegt þegar þú skiptir um síma
+
+🔒 SKJÖLIN ERU ÞÍN
+• Skanninn virkar án nettengingar
+• Skjölin fara aðeins úr símanum þegar þú deilir þeim
+• Enginn aðgangur nauðsynlegur og hægt er að slökkva á nafnlausri talningu á notkun
+
+Gott að vita: Skönnun og textagreining nota Google ML Kit í gegnum þjónustu Google Play.
+
+❤️ FRÁ NAVGURUKUL
+NavGurukul býr til Pappír. Það eru samtök sem starfa án hagnaðarsjónarmiða og veita ungu fólki úr fátækum fjölskyldum á Indlandi ókeypis menntun í tækni. Þess vegna er appið ókeypis. Viltu styðja starfið? Þú getur gefið framlag á navgurukul.org/donate

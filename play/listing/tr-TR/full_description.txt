@@ -1,0 +1,40 @@
+Kağıt, telefonunuzla belge tarama uygulamasıdır: belgenin fotoğrafını çekin, temiz ve okunaklı bir PDF elde edin. Ücretsiz PDF tarayıcı; reklam yok, abonelik yok, üyelik yok. İnternet olmadan da çalışır.
+
+📄 Belge tarama ve PDF
+• Kamerayla çekin ya da galeriden fotoğraf seçin
+• Kenarlar otomatik bulunur; dilerseniz kırpın, döndürün
+• Gölgeler temizlenir, yazılar net görünür
+• Tek taramada 50 sayfaya kadar
+• Kimlik kartı, özgeçmiş (CV), fatura, fiş, sözleşme, dilekçe ve ders notları için uygundur
+
+🔍 Fotoğraftan metin kopyalama (OCR)
+• Taradığınız belgedeki yazıyı kopyalayın, yeniden yazmakla uğraşmayın
+• Türkçe, İngilizce ve Latin harfli diğer dilleri; ayrıca Hintçe, Çince, Japonca ve Koreceyi okur
+• Aradığınız kelimeyi taramaların içinde bulun
+
+🔳 QR kod okuyucu ve barkod
+• QR kodu okutun; bağlantıyı açın, kişiyi kaydedin, numarayı arayın
+• Wi-Fi kodunu okutun, şifresini görün
+• Ürün barkodlarını okuyun
+• Okuttuğunuz kodlara geçmişten yeniden ulaşın
+• Bağlantı, metin, telefon veya Wi-Fi için QR kod oluşturun
+
+✍️ İmza, form ve şifre
+• İmzanızı çizin, sayfada istediğiniz yere yerleştirin
+• Form doldurmak için metin ve tarih ekleyin
+• PDF dosyanıza şifre koyun
+• PDF birleştirin veya bölün
+• Word (.docx) olarak dışa aktarın, sayfaları JPG olarak kaydedin
+• WhatsApp ve e-posta için PDF boyutunu küçültün
+
+🔒 Belgeleriniz sizde kalır
+• Siz paylaşmadıkça belgeler telefonunuzdan çıkmaz
+• Her şeyi tek dosyaya yedekleyin
+• Ana ekran widget'ı ve hızlı ayar düğmeleriyle taramaya hemen başlayın
+• Yalnızca anonim kullanım sayıları tutulur; isterseniz kapatabilirsiniz
+
+PDF tarayıcı, Google Play Hizmetleri üzerinden Google ML Kit ile çalışır.
+
+💛 Kâr amacı gütmeyen bir kuruluştan
+Kağıt'ı NavGurukul geliştirdi. NavGurukul, Hindistan'da yoksul ailelerden gelen gençlere ücretsiz teknoloji eğitimi veren, kâr amacı gütmeyen bir kuruluştur. Uygulama işinize yaradıysa buradan bağış yapabilirsiniz:
+navgurukul.org/donate

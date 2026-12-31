@@ -1,0 +1,46 @@
+Papir je skener dokumentov v vašem telefonu. Fotografirajte list ali izberite sliko iz galerije in dobili boste čist, poravnan PDF. Brez oglasov, brez naročnine in brez registracije: vse funkcije so brezplačne.
+
+📄 PDF skener: od fotografije do končnega dokumenta
+• Robovi lista se zaznajo samodejno, obrezovanje pa lahko popravite ročno
+• Strani preprosto zavrtite in odstranite sence
+• Do 50 strani v enem skenu: dovolj za pogodbo, zapiske ali seminarsko nalogo
+• Priročno za osebno izkaznico, račune, pogodbe, življenjepis, potrdila, spričevala in šolske liste
+
+✍️ Podpišite in izpolnite brez tiskalnika
+• S prstom narišite podpis in ga postavite na pravo mesto na strani
+• Dodajte besedilo in datum ter izpolnite obrazec ali vlogo
+• PDF zaščitite z geslom, če vsebuje osebne podatke
+
+🔳 Čitalnik QR kod in črtnih kod
+• Prebere povezave, stike, telefonske številke in kode izdelkov
+• Pokaže geslo za Wi-Fi, ki je zapisano v QR kodi
+• Shrani zgodovino, zato vsako skenirano QR kodo zlahka najdete
+• Ustvari QR kodo za povezavo, besedilo, telefon ali omrežje Wi-Fi
+
+🔍 Prepoznavanje besedila (OCR)
+• Besedilo s skena kopirajte, namesto da ga prepisujete
+• Iščite besede v skeniranih dokumentih
+• Prepozna slovenščino, angleščino in druge jezike v latinici, poleg tega pa še hindijščino, kitajščino, japonščino in korejščino
+• Dokument shranite kot Wordovo datoteko (.docx)
+
+🗂️ Delo s PDF-ji
+• Združite več PDF-jev v enega ali velikega razdelite na dele
+• Zmanjšajte PDF, da ga boste lažje poslali po WhatsAppu ali e-pošti
+• Strani shranite kot JPG
+
+🔒 Dokumenti ostanejo pri vas
+• Skener dokumentov deluje tudi brez interneta
+• Vse ostane v telefonu, dokler se sami ne odločite za deljenje
+• Uporabniški račun ni potreben, anonimno statistiko uporabe pa lahko izklopite
+• Varnostna kopija vsega v eni datoteki
+
+🎒 Kdaj pride prav
+Potrebujete kopijo potrdila, tiskalnika pa ni v bližini? Odprite skener dokumentov, slikajte list in takoj pošljite PDF. Študentom PDF skener pomaga zbrati zapiske v en dokument, v kavarni pa čitalnik QR kod odpre meni in pokaže geslo za Wi-Fi. Skeniranje dokumentov je tako opravljeno kar s telefonom.
+
+⚡ Vedno pri roki
+Pripomoček na začetnem zaslonu in gumbi v hitrih nastavitvah odprejo PDF skener z enim dotikom.
+
+Aplikacija uporablja Google ML Kit prek storitev Google Play.
+
+❤️ Kdo je ustvaril Papir
+Aplikacijo je razvil NavGurukul, neprofitna organizacija, ki mladim iz revnih družin v Indiji omogoča brezplačno izobraževanje na področju tehnologije. Njihovo delo lahko podprete z donacijo: navgurukul.org/donate

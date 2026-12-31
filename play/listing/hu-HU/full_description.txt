@@ -1,0 +1,46 @@
+A Papír egy dokumentumszkenner a telefonodra: nincs reklám, nincs előfizetés, nincs regisztráció. Szkennelj be bármilyen dokumentumot PDF-be, másold ki a szöveget a képekről, és olvasd be a QR-kódokat. Minden funkció ingyenes, az irataid pedig a saját telefonodon maradnak.
+
+📄 DOKUMENTUMOK SZKENNELÉSE PDF-BE
+• Dokumentumszkennelés telefonnal: számla, nyugta, szerződés, bizonyítvány, jegyzet, önéletrajz vagy lakcímkártya
+• A PDF-szkenner magától megtalálja a lap széleit
+• Vágd körbe, forgasd el, és tüntesd el az árnyékokat
+• Egy szkenneléssel akár 50 oldal egyetlen PDF-ben
+• A galériában lévő fotókból is készíthetsz PDF-et
+
+✍️ ALÁÍRÁS ÉS KITÖLTÉS
+• Rajzold meg az aláírásodat az ujjaddal, és helyezd el az oldalon, például egy bérleti szerződésen
+• Tölts ki űrlapokat: írd rá a neved, a dátumot vagy bármilyen szöveget
+
+🗂 PDF SZERKESZTÉSE ÉS MEGOSZTÁSA
+• Védd jelszóval a PDF-et, mielőtt elküldöd a bérjegyzéket vagy a bankszámlakivonatot
+• Fűzz össze több szkennelést egy PDF-be, vagy bontsd részekre a PDF-et
+• Csökkentsd a PDF méretét, hogy könnyen elküldhesd e-mailben vagy WhatsAppon
+• Exportáld Word-fájlba (.docx), vagy mentsd az oldalakat JPG-képként
+
+🔤 SZÖVEGFELISMERÉS (OCR)
+• Másold ki a szöveget a beszkennelt oldalról vagy fotóról, így nem kell begépelned
+• Olvassa a magyar, az angol és más latin betűs nyelveket, valamint a hindi, maráthi, nepáli, szanszkrit, kínai, japán és koreai szöveget
+• A kereső a beszkennelt dokumentumokon belül is megtalálja a szavakat
+
+🔳 QR-KÓD OLVASÓ ÉS VONALKÓDOLVASÓ
+• Olvass be QR-kódot linkhez, névjegyhez, telefonszámhoz vagy wifihez
+• Nézd meg a QR-kódban tárolt wifijelszót
+• Olvasd le a termékek vonalkódját
+• A korábbi QR-kódokat megtalálod az előzményekben
+
+➕ QR-KÓD KÉSZÍTÉS
+• Készíts saját QR-kódot linkhez, szöveghez, telefonszámhoz vagy a vendégek wifijéhez
+
+⚡ MINDIG KÉZNÉL
+• Widget a kezdőképernyőn és csempék a gyorsbeállításokban
+• Biztonsági mentés mindenről egyetlen fájlba, ami telefoncserénél jól jön
+
+🔒 AZ IRATAID NÁLAD MARADNAK
+• A szkenner internet nélkül is működik
+• A dokumentumok csak akkor hagyják el a telefonodat, ha te megosztod őket
+• Nem kell fiók, a névtelen használati statisztika pedig kikapcsolható
+
+A szkennelés és a szövegfelismerés a Google ML Kitet használja a Google Play-szolgáltatásokon keresztül.
+
+❤️ A NAVGURUKUL KÉSZÍTETTE
+A Papír mögött a NavGurukul nonprofit szervezet áll, amely szegény családból származó indiai fiataloknak ad ingyenes technológiai képzést. Ezért ingyenes az alkalmazás is. Ha szívesen támogatnád ezt a munkát, itt adományozhatsz: navgurukul.org/donate

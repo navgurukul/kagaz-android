@@ -1,0 +1,40 @@
+Iphepha yi-app yokuskena amadokhumenti ngefoni yakho: thatha isithombe sephepha, uthole i-PDF ecacile nefundeka kalula. Yi-PDF scanner yamahhala: ayinazo izikhangiso, ayikhokhisi imali yanyanga zonke, futhi awudingi ukubhalisa. Isebenza nangaphandle kwe-inthanethi.
+
+📄 Skena amadokhumenti abe yi-PDF
+• Thatha isithombe ngekhamera noma ukhethe izithombe kugalari
+• Ithola imiphetho yephepha ngokwayo, futhi ungakwazi ukusika nokuzungezisa ikhasi
+• Isusa izithunzi ukuze umbhalo ucace
+• Amakhasi afika ku-50 ngokuskena okukodwa
+• Ilungele i-ID, i-CV, isitifiketi sikamatikuletsheni, ama-invoyisi, amarisidi, izinkontileka nomsebenzi wesikole
+
+🔍 Kopisha umbhalo osesithombeni
+• Kopisha umbhalo odokhumentini ngaphandle kokuwubhala kabusha
+• Ifunda umbhalo obhalwe ngezinhlamvu zesiLatini, njengesiZulu nesiNgisi, kanye nesiHindi, isiShayina, isiJapane nesiKorea
+• Sesha igama ngaphakathi kwamadokhumenti owaskenile
+
+🔳 Skena i-QR code ne-barcode
+• Skena i-QR code ukuze uvule ilinki, ugcine inombolo yomuntu noma ushaye ucingo
+• Skena i-QR code ye-Wi-Fi ubone iphasiwedi yayo
+• Skena i-barcode yomkhiqizo
+• Thola futhi amakhodi owaskene ngaphambilini emlandweni
+• Yenza i-QR code yelinki, yombhalo, yenombolo yocingo noma ye-Wi-Fi
+
+✍️ Sayina, gcwalisa amafomu, vikela amafayela
+• Dweba isiginesha yakho uyibeke ekhasini
+• Faka umbhalo noma usuku ukuze ugcwalise ifomu
+• Vikela i-PDF ngephasiwedi
+• Hlanganisa ama-PDF noma uwahlukanise
+• Yikhiphe njenge-Word (.docx) noma ugcine amakhasi njengezithombe ze-JPG
+• Yenza i-PDF ibe ncane ukuze kube lula ukuyithumela nge-WhatsApp noma nge-imeyili
+
+🔒 Amadokhumenti akho ahlala kuwe
+• Ahlala efonini yakho, aphuma kuphela uma uwathumela wena
+• Gcina ikhophi yakho konke efayeleni elilodwa
+• Iwijethi esikrinini sasekhaya nezinkinobho zezilungiselelo ezisheshayo zikusiza uqale ukuskena masinyane
+• Kubalwa kuphela ukuthi i-app isetshenziswa kangaki, ngaphandle kokwazi ukuthi ungubani, futhi ungakucisha lokho
+
+Le PDF scanner isebenza nge-Google ML Kit ngamasevisi e-Google Play.
+
+💛 Yenziwe yinhlangano engenzi nzuzo
+I-app ethi Iphepha yenziwe yi-NavGurukul, inhlangano engenzi nzuzo enikeza intsha evela emindenini empofu eNdiya imfundo yamahhala yezobuchwepheshe. Uma i-app ikusizile, unganikela lapha:
+navgurukul.org/donate

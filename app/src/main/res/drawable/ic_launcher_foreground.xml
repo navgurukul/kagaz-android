@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <group android:scaleX="0.82" android:scaleY="0.82" android:pivotX="54" android:pivotY="54">
+        <!-- scanner corner brackets -->
+        <path android:strokeColor="#FFFFFF" android:strokeWidth="4" android:strokeLineCap="round" android:strokeLineJoin="round"
+            android:pathData="M26,36V28a4,4 0,0 1,4 -4h8M70,24h8a4,4 0,0 1,4 4v8M82,72v8a4,4 0,0 1,-4 4h-8M38,84h-8a4,4 0,0 1,-4 -4v-8" />
+        <!-- folded sheet of paper -->
+        <path android:fillColor="#FFFFFF" android:pathData="M42,33h17l9,9v29a2,2 0,0 1,-2 2H42a2,2 0,0 1,-2 -2V35a2,2 0,0 1,2 -2z" />
+        <path android:fillColor="#CFE8E0" android:pathData="M59,33v9h9z" />
+        <path android:fillColor="#1F8A6E" android:pathData="M45,49h18v3H45zM45,55h18v3H45zM45,61h12v3H45z" />
+    </group>
+</vector>

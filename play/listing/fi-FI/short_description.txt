@@ -1,0 +1,1 @@
+Skannaa asiakirjat PDF:ksi ilman mainoksia. Allekirjoita ja lue QR-koodit

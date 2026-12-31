@@ -1,0 +1,48 @@
+Iragarkirik gabe, harpidetzarik gabe eta erregistratu beharrik gabe. Papera doako aplikazio bat da, dokumentuak mugikorrarekin eskaneatzeko: atera argazkia orriari eta PDF garbi bat izango duzu, bidaltzeko prest. QR kodeak irakurri eta sortzen ditu, eta orrietako testua kopiatzen du.
+
+📄 PDF ESKANERRA MUGIKORREAN
+• Eskaneatu fakturak, ordainagiriak, nominak, kontratuak, apunteak, ziurtagiriak, NANa edo curriculuma
+• Orriaren ertzak automatikoki detektatzen dira; gero, moztu, biratu eta itzalak garbitu ditzakezu
+• Gehienez 50 orrialde eskaneatze bakoitzean
+• Bihurtu PDF galerian dituzun argazkiak ere
+
+✍️ SINATU ETA BETE INPRIMAKIAK
+• Marraztu zure sinadura eta jarri orrialdean
+• Gehitu testua edo data, inprimakiak paperean atera gabe betetzeko
+
+🔒 BIDALTZEKO PREST DAUDEN PDFAK
+• Babestu PDFa pasahitzarekin, bankuko laburpen bat edo txosten mediko bat bidali aurretik
+• Batu hainbat PDF edo zatitu dokumentu luze bat
+• Txikitu PDFa WhatsAppez edo posta elektronikoz bidaltzeko
+• Gorde orrialdeak JPG irudi gisa
+
+🔤 ARGAZKITIK TESTURA (OCR)
+• Kopiatu eskaneatutako dokumentuen testua, berriz idatzi beharrik gabe
+• Esportatu Wordera (.docx) eta jarraitu editatzen
+• Euskara, gaztelania, ingelesa eta alfabeto latinoa duten beste hizkuntza batzuk irakurtzen ditu, baita hindia, txinera, japoniera eta koreera ere
+• Bilatu hitz bat eta aurkitu hitz hori duen dokumentua
+
+🔳 QR KODEEN ETA BARRA-KODEEN IRAKURGAILUA
+• Irakurri esteken, kontaktuen, telefono-zenbakien eta wifi-sareen QR kodeak
+• Ikusi eta kopiatu kodean dagoen wifi-pasahitza
+• Irakurri produktuen barra-kodeak
+• Berreskuratu lehen irakurritako kodeak historialetik
+
+➕ SORTU QR KODEAK
+• Egin QR kode bat esteka, testu edo telefono-zenbaki baterako, edo etxeko wifirako
+• Partekatu QR kodea irudi gisa
+
+⚡ BETI ESKURA
+• Ireki eskanerra hasierako pantailako widgetetik edo ezarpen bizkorretatik
+• Egin guztiaren babeskopia fitxategi bakar batean
+
+🛡️ DOKUMENTUAK ZUREAK DIRA
+• Dokumentuak eskaneatzeko ez duzu Interneteko konexiorik behar
+• Dena zure mugikorrean geratzen da, zuk partekatu nahi izan ezean
+• Ez da konturik sortu behar
+• Aplikazioak modu anonimoan bakarrik zenbatzen du erabilera, eta hori desaktiba dezakezu
+
+Eskanerrak eta testu-ezagutzak Google ML Kit erabiltzen dute, Google Play zerbitzuen bidez.
+
+❤️ NAVGURUKULEK EGINA
+Papera doakoa da, NavGurukulek egiten duelako. Irabazi-asmorik gabeko erakunde bat da, eta teknologia-prestakuntza doan eskaintzen die Indiako familia pobreetako gazteei. Haren lana babestu nahi baduzu, dohaintza egin dezakezu hemen: navgurukul.org/donate

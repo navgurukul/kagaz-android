@@ -1,0 +1,59 @@
+NO ADS. NO SUBSCRIPTIONS. NO SIGN-UP. Document Scanner (Kagaz PDF Scanner) is a completely free PDF scanner, PDF maker and QR code scanner by NavGurukul, a non-profit. There are no ads anywhere in the app, not even after you scan.
+
+Scan documents to PDF with your phone camera, turn photos into PDF, copy text from any page with OCR, and scan or create QR codes and barcodes. The doc scanner works offline and keeps your documents on your phone.
+
+💎 PREMIUM FEATURES, ALL FREE
+Other scanner apps lock these behind a paid subscription. Here they are free for everyone, with no trial and no limits:
+• Password-protected PDFs: lock ID cards, bank statements and medical reports before you share
+• Sign documents: draw your signature once and place it on any page
+• Fill forms: add your name, date or any text anywhere on a page
+• Export to Word (.docx): turn scanned pages into an editable document
+• OCR on every page with no page limit
+• Merge any number of scans, split PDFs and make small PDFs for WhatsApp
+• Save pages as JPG images to your gallery
+
+📄 DOCUMENT SCANNER & PDF MAKER
+• Scan documents, receipts, bills, ID cards, certificates, notes, forms and books
+• Automatic edge detection, crop, rotate and shadow cleaning
+• Scan both sides of an ID card onto one page
+• Scan up to 50 pages into one PDF, or turn photos from your gallery into a PDF
+• Share PDFs on WhatsApp, email or Drive, or open them in any PDF app
+
+✍️ SIGN ANY PDF, STAMP AND WATERMARK
+• Sign a PDF from your phone, Drive or WhatsApp: add your signature, initials or stamp anywhere on the page
+• Save your signature, initials and stamp once: draw them, or photograph them on white paper
+• Put your initials on every page in one tap
+• Watermark a copy with "Copy", "Confidential" or your own words; the original stays as it is
+
+🔤 TEXT RECOGNITION (OCR)
+• Extract text from images and scanned pages, then copy or share it
+• Reads English and other Latin-script languages such as French, Spanish and Malay, plus Hindi, Chinese, Japanese and Korean
+• Search finds words inside every scanned document
+
+🔳 QR CODE & BARCODE SCANNER
+• Scan QR codes and barcodes: links, Wi-Fi, contacts, phone numbers and product codes
+• See and copy Wi-Fi passwords in one tap
+• QR history saved on your phone
+
+➕ QR CODE GENERATOR
+• Create QR codes for links, text, phone numbers and Wi-Fi
+• Let guests join your Wi-Fi without typing the password
+• Share the QR as an image or print it
+
+🗂 ORGANISE YOUR PAPERS
+• Reorder, remove, rotate or split pages
+• Merge several scans into one PDF
+• Rename documents and back up everything to one file (save it to your own Google Drive)
+
+⚡ ONE-TAP SCANNING
+• Home-screen widget, quick-settings tiles and app shortcuts open the scanner instantly
+
+🔒 PRIVATE BY DESIGN
+• Your documents, text and QR codes never leave your phone unless you share them
+• No account needed, no ads, no tracking for advertising
+• Anonymous usage counts help us improve the app and can be turned off in Settings
+
+Scanning and text recognition run on your phone using Google ML Kit through Google Play services.
+
+❤️ MADE BY NAVGURUKUL
+This scanner app, first released as Kagaz, is free because NavGurukul, a non-profit, builds it. NavGurukul gives young people from poor families in India a free education in technology. Any donation helps educate a poor child in India: navgurukul.org/donate

@@ -1,0 +1,50 @@
+Walang ads, walang subscription, at hindi kailangang mag-sign up. Ang Papel ay isang PDF scanner app para sa cellphone mo: kunan lang ng litrato ang dokumento at magiging malinis na PDF na ito. Document scanner, OCR, pirma, at QR code scanner sa iisang app. Libre ang lahat ng features at gumagana kahit walang internet.
+
+📄 Document scanner at PDF maker
+• I-scan ang mga ID, resibo, kontrata, birth certificate, diploma, resume, notes, at school papers
+• Kusang hinahanap ang gilid ng papel, at puwede mong i-crop, i-rotate, at linisin ang anino
+• Hanggang 50 pahina sa bawat scan, sa iisang PDF
+• Gawing PDF ang mga litratong nasa gallery mo
+• I-save ang mga pahina bilang JPG
+
+✍️ Pirmahan ang kahit anong PDF, stamp at watermark
+• Buksan ang PDF mula sa phone, Drive o WhatsApp at ilagay ang pirma, initials o stamp mo kahit saan
+• I-save nang isang beses ang pirma, initials at stamp: iguhit ito, o kunan ng litrato sa puting papel
+• Initials sa bawat page sa isang tap
+• Lagyan ng watermark ang kopya, gaya ng "Copy" o sarili mong salita; hindi nagbabago ang original
+
+📑 Mga PDF tool na magagamit araw-araw
+• Lagyan ng password ang PDF bago mo ipadala ang ID o payslip mo
+• Iguhit ang pirma mo nang isang beses, saka ilagay saanman sa pahina
+• Magdagdag ng text at petsa para sagutan ang form nang hindi na ito pini-print
+• I-export sa Word (.docx) para ma-edit pa
+• Pagsamahin ang ilang PDF o hatiin ang isang PDF
+• Paliitin ang PDF para madaling ipadala sa Messenger, WhatsApp, o email
+
+🔤 Kopyahin ang text mula sa scan (OCR)
+• Kunin ang text mula sa mga na-scan na dokumento at litrato, saka kopyahin
+• Nakakabasa ng Filipino, English, at iba pang wikang gumagamit ng alpabetong Latin, pati Chinese, Japanese, Korean, at Hindi
+• Nahahanap ng search pati ang mga salitang nasa loob ng scan, kaya mabilis makita ang lumang dokumento
+
+🔳 QR code scanner at barcode scanner
+• Mag-scan ng QR code para sa link, Wi-Fi, contact, at phone number, pati barcode ng produkto
+• I-scan ang QR code ng Wi-Fi para makita at makopya ang password
+• Naka-save sa phone mo ang QR history para mabalikan anumang oras
+
+➕ QR code generator
+• Gumawa ng QR code para sa link, text, phone number, o Wi-Fi
+• Isang scan lang ng bisita sa bahay o customer sa tindahan, konektado na sa Wi-Fi
+
+⚡ Isang tap, scan agad
+• May widget sa home screen at button sa quick settings para mabuksan agad ang PDF scanner
+• I-back up ang lahat sa iisang file para hindi mahirap magpalit ng phone
+
+🔒 Nasa phone mo lang ang mga dokumento
+• Hindi lalabas sa phone mo ang mga dokumento maliban kung ikaw mismo ang mag-share
+• Hindi kailangan ng account at gumagana offline
+• Puwedeng i-off ang anonymous na bilang ng paggamit sa app
+
+Gumagamit ang scanning at OCR ng Google ML Kit sa pamamagitan ng Google Play services.
+
+❤️ Gawa ng NavGurukul
+Ang NavGurukul ay isang non-profit na nagbibigay ng libreng edukasyon sa teknolohiya sa mga kabataang mula sa mahihirap na pamilya sa India. Kung nakatulong sa iyo ang app, puwede kang mag-donate para makapag-aral ang mas maraming bata: navgurukul.org/donate

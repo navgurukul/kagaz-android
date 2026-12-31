@@ -1,0 +1,53 @@
+Sem anúncios, sem assinatura mensal e sem cadastro. O Papel é um app grátis para escanear documentos pelo celular: tire uma foto e receba um PDF limpo, pronto para enviar. Ele também é leitor de QR Code e copia o texto das páginas.
+
+📄 SCANNER PDF NO CELULAR
+• Escaneie RG, CNH, boletos, notas fiscais, recibos, contratos, currículo e trabalhos da escola
+• O app encontra as bordas da folha sozinho; você pode cortar, girar e limpar as sombras
+• Até 50 páginas em cada digitalização
+• Transforme em PDF as fotos que já estão na galeria
+
+🖋️ ASSINAR QUALQUER PDF, CARIMBO E MARCA D'ÁGUA
+• Abra um PDF do celular, do Drive ou do WhatsApp e coloque sua assinatura, rubrica ou carimbo onde quiser
+• Salve sua assinatura, rubrica e carimbo uma vez: desenhe na tela ou fotografe no papel branco
+• Rubrique todas as páginas com um toque
+• Coloque marca d'água numa cópia, como "Cópia" ou "Confidencial"; o original continua igual
+
+✍️ ASSINAR E PREENCHER
+• Escreva nome, data ou qualquer texto em um formulário, sem precisar imprimir
+
+🔒 PDF COM SENHA E DO TAMANHO CERTO
+• Coloque senha no PDF antes de enviar extratos, exames ou contratos
+• Junte vários PDFs em um só ou divida um arquivo grande
+• Diminua o PDF para mandar pelo WhatsApp ou por e-mail
+• Salve as páginas como imagens JPG
+
+🔤 COPIAR TEXTO DE FOTO (OCR)
+• Copie o texto de um documento escaneado sem digitar tudo de novo
+• Exporte para Word (.docx) e continue editando
+• Reconhece português, inglês, espanhol e outros idiomas do alfabeto latino, além de hindi, chinês, japonês e coreano
+• Procure uma palavra e ache o documento em que ela aparece
+
+🔳 LEITOR DE QR CODE E CÓDIGO DE BARRAS
+• Leia QR Code de links, contatos, telefones e redes Wi-Fi
+• Veja e copie a senha do Wi-Fi que está no código
+• Leia o código de barras de produtos
+• Encontre no histórico tudo o que você já leu
+
+➕ CRIAR QR CODE
+• Crie um QR Code com link, texto, telefone ou o Wi-Fi da sua casa ou loja
+• Compartilhe como imagem ou imprima
+
+⚡ SEMPRE À MÃO
+• Abra o scanner pelo widget da tela inicial ou pelas configurações rápidas
+• Faça backup de tudo em um único arquivo
+
+🛡️ SEUS DOCUMENTOS FICAM COM VOCÊ
+• Dá para escanear documentos mesmo sem internet
+• Tudo fica no seu celular, a não ser que você decida compartilhar
+• Não é preciso criar conta
+• O app só conta o uso de forma anônima, e você pode desativar isso
+
+O scanner e o reconhecimento de texto usam o Google ML Kit por meio do Google Play Services.
+
+❤️ FEITO PELA NAVGURUKUL
+O Papel é grátis porque é feito pela NavGurukul, uma organização sem fins lucrativos que oferece educação gratuita em tecnologia a jovens de famílias pobres da Índia. Se quiser apoiar esse trabalho, faça uma doação em navgurukul.org/donate

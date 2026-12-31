@@ -1,0 +1,46 @@
+Papier is 'n dokumentskandeerder vir jou foon, sonder advertensies, sonder intekening en sonder registrasie. Skandeer dokumente na PDF, kopieer teks uit foto's en lees QR-kodes. Alles is gratis, en jou dokumente bly op jou eie foon.
+
+📄 SKANDEER DOKUMENTE NA PDF
+• Skandeer enige papier met jou foon se kamera: ID-dokument, CV, fakture, kwitansies, skoolwerk of jou matrieksertifikaat
+• Die PDF-skandeerder kry self die rande van die bladsy
+• Sny, draai en verwyder skaduwees
+• Tot 50 bladsye per skandering in een PDF
+• Maak ook 'n PDF van foto's in jou galery
+
+✍️ TEKEN EN VUL VORMS IN
+• Teken jou handtekening met jou vinger en plaas dit op die bladsy, byvoorbeeld op 'n huurkontrak
+• Vul vorms in: voeg jou naam, die datum of ander teks by
+
+🗂 WERK MET JOU PDF'S
+• Sit 'n wagwoord op 'n PDF voordat jy 'n bankstaat of mediese verslag stuur
+• Voeg skanderings saam in een PDF, of verdeel 'n PDF
+• Maak die PDF kleiner vir WhatsApp of e-pos
+• Voer uit na Word (.docx) of stoor bladsye as JPG
+
+🔤 TEKSHERKENNING (OCR)
+• Kopieer teks uit 'n skandering of foto, dan hoef jy dit nie oor te tik nie
+• Lees Afrikaans, Engels en ander tale in Latynse skrif, asook Hindi, Marathi, Nepalees, Sanskrit, Chinees, Japannees en Koreaans
+• Soek 'n woord en kry dit binne-in jou geskandeerde dokumente
+
+🔳 QR-KODE- EN STREPIESKODESKANDEERDER
+• Skandeer 'n QR-kode (QR code) vir skakels, kontakte, telefoonnommers en Wi-Fi
+• Sien die Wi-Fi-wagwoord wat in die QR-kode is
+• Lees die strepieskode op produkte
+• Vorige QR-kodes bly in jou geskiedenis
+
+➕ MAAK JOU EIE QR-KODE
+• Skep 'n QR-kode vir 'n skakel, teks, telefoonnommer of die Wi-Fi by jou huis of gastehuis
+
+⚡ VINNIG BYDERHAND
+• Legstuk op jou tuisskerm en teëls in die kitsinstellings
+• Rugsteun alles in een lêer, handig wanneer jy 'n nuwe foon kry
+
+🔒 JOU DOKUMENTE BLY JOUNE
+• Die skandeerder werk vanlyn, so dit gebruik nie jou data om 'n bladsy te skandeer nie
+• Dokumente verlaat jou foon net as jy dit self deel
+• Geen rekening nodig nie, en jy kan die anonieme gebruikstatistiek afskakel
+
+Skandering en teksherkenning werk met Google ML Kit deur Google Play-dienste.
+
+❤️ GEMAAK DEUR NAVGURUKUL
+Papier word gemaak deur NavGurukul, 'n organisasie sonder winsoogmerk. NavGurukul gee jongmense uit arm gesinne in Indië gratis opleiding in tegnologie. Dis hoekom die app gratis is. Wil jy help? Skenk by navgurukul.org/donate

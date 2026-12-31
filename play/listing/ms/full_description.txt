@@ -1,0 +1,44 @@
+Tiada iklan, tiada langganan, tidak perlu daftar akaun. Kertas ialah aplikasi pengimbas dokumen untuk telefon anda: ambil gambar sahaja, dan dokumen terus menjadi PDF yang kemas dan jelas. Imbas dokumen, tandatangani PDF, salin teks dan imbas kod QR dalam satu aplikasi. Semua ciri percuma dan boleh digunakan tanpa Internet.
+
+📄 Imbas dokumen ke PDF
+• Imbas MyKad, resit, invois, sijil, surat perjanjian, resume, nota dan kerja sekolah
+• Tepi kertas dikesan secara automatik, kemudian boleh dipotong, diputar dan dibersihkan daripada bayang
+• Imbas sehingga 50 halaman setiap kali dan satukan dalam satu PDF
+• Tukar gambar dalam galeri kepada PDF
+• Simpan halaman sebagai gambar JPG
+
+📑 Alat PDF yang berguna
+• Letak kata laluan pada PDF sebelum menghantar salinan kad pengenalan atau slip gaji
+• Lukis tandatangan sekali, kemudian letakkan di mana-mana pada halaman
+• Tambah teks dan tarikh untuk mengisi borang tanpa perlu mencetaknya
+• Tukar hasil imbasan kepada Word (.docx) untuk disunting
+• Gabungkan beberapa PDF atau pisahkan satu PDF
+• Kecilkan saiz PDF supaya mudah dihantar melalui WhatsApp atau e-mel
+
+🔤 Salin teks daripada dokumen (OCR)
+• Ambil teks daripada hasil imbasan dan gambar, kemudian salin
+• Boleh membaca bahasa Melayu, Inggeris dan bahasa lain dalam tulisan Rumi, serta Cina, Jepun, Korea dan Hindi
+• Carian turut menemui perkataan di dalam dokumen yang telah diimbas
+
+🔳 Imbas kod QR dan kod bar
+• Imbas kod QR untuk pautan, Wi-Fi, kenalan dan nombor telefon, serta kod bar produk
+• Imbas kod QR Wi-Fi untuk melihat dan menyalin kata laluannya
+• Sejarah imbasan kod QR disimpan dalam telefon untuk dirujuk semula
+
+➕ Cipta kod QR
+• Cipta kod QR untuk pautan, teks, nombor telefon atau Wi-Fi
+• Tetamu di rumah atau pelanggan di kedai hanya perlu imbas untuk menyambung ke Wi-Fi
+
+⚡ Satu ketikan, terus imbas
+• Widget pada skrin utama dan butang tetapan pantas membuka pengimbas PDF dengan segera
+• Sandarkan semuanya ke dalam satu fail, jadi lebih mudah apabila bertukar telefon
+
+🔒 Dokumen kekal dalam telefon anda
+• Dokumen tidak keluar dari telefon melainkan anda sendiri yang berkongsi
+• Tidak perlu akaun dan berfungsi di luar talian
+• Statistik penggunaan tanpa nama boleh dimatikan pada bila-bila masa
+
+Imbasan dan pengecaman teks menggunakan Google ML Kit melalui perkhidmatan Google Play.
+
+❤️ Dibangunkan oleh NavGurukul
+NavGurukul ialah pertubuhan bukan berasaskan keuntungan yang memberikan pendidikan teknologi percuma kepada anak muda daripada keluarga miskin di India. Jika aplikasi ini membantu anda, sumbangan anda dapat membantu mereka terus belajar: navgurukul.org/donate

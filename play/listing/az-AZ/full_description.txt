@@ -1,0 +1,38 @@
+Kağız telefonunuz üçün sənəd skaneridir: kağızın şəklini çəkin, təmiz və aydın PDF alın. Pulsuz PDF skaner: reklam yoxdur, abunəlik yoxdur, qeydiyyat yoxdur. İnternetsiz də işləyir.
+
+📄 Sənəd skan etmək və PDF hazırlamaq
+• Kamera ilə çəkin və ya qalereyadan şəkil seçin
+• Kağızın kənarları avtomatik tapılır, istəsəniz kəsin və çevirin
+• Kölgələr təmizlənir, yazı aydın görünür
+• Bir skanda 50 səhifəyə qədər
+• Şəxsiyyət vəsiqəsi, CV, qaimə, çek, müqavilə, arayış və dərs qeydləri üçün rahatdır
+
+🔳 QR kod və barkod oxuyucu
+• QR kodu oxudun: linki açın, kontaktı yadda saxlayın, nömrəyə zəng edin
+• Wi-Fi kodunu oxudun və şifrəsini görün
+• Məhsulların barkodunu oxuyun
+• Əvvəlki kodları tarixçədə tapın
+• Link, mətn, telefon və ya Wi-Fi üçün QR kod yaradın
+
+✍️ İmza, forma və şifrə
+• İmzanızı çəkin və səhifədə istədiyiniz yerə qoyun
+• Formanı doldurmaq üçün mətn və tarix əlavə edin
+• PDF faylına şifrə qoyun
+• PDF fayllarını birləşdirin və ya bölün
+• Word (.docx) formatına çıxarın, səhifələri JPG kimi saxlayın
+• WhatsApp və e-poçt üçün PDF-in ölçüsünü kiçildin
+
+🔍 Şəkildən mətni kopyalamaq
+Mətn tanıma latın əlifbası ilə yazılmış mətnləri, həmçinin hind, çin, yapon və koreya dillərini oxuyur. Mətni kopyalaya və skanların içində söz axtara bilərsiniz. Azərbaycan dilində mətndə bəzi hərfləri, məsələn «ə» hərfini, kopyaladıqdan sonra yoxlamağınız məsləhətdir.
+
+🔒 Sənədləriniz sizdə qalır
+• Siz paylaşmasanız, sənədlər telefondan kənara çıxmır
+• Hər şeyin ehtiyat nüsxəsini bir faylda saxlayın
+• Əsas ekran vidceti və sürətli ayar düymələri ilə skana dərhal başlayın
+• Yalnız anonim istifadə sayları toplanır, onu da söndürmək olar
+
+PDF skaner Google Play xidmətləri vasitəsilə Google ML Kit ilə işləyir.
+
+💛 Qeyri-kommersiya təşkilatından
+Kağız tətbiqini NavGurukul hazırlayıb. Bu, Hindistanda yoxsul ailələrdən olan gənclərə pulsuz texnologiya təhsili verən qeyri-kommersiya təşkilatıdır. Tətbiq işinizə yaradısa, buradan ianə edə bilərsiniz:
+navgurukul.org/donate

@@ -1,0 +1,7 @@
+<resources>
+    <!-- India only: UPI and Aadhaar. Everything else comes from values/. -->
+    <string name="tile_qr_sub">Links, Wi-Fi, UPI</string>
+    <string name="qr_empty_body">Scan QR codes and barcodes: links, Wi-Fi, contacts, UPI, product codes. History stays on your phone.</string>
+    <string name="intro3_body">Links, Wi-Fi passwords, UPI, contacts, products. Scan once, find it later in your history.</string>
+    <string name="lock_body">Anyone opening the PDF will need this password. Use it for Aadhaar, bank papers or medical reports.</string>
+</resources>

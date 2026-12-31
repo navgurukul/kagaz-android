@@ -1,0 +1,48 @@
+Sem anúncios, sem subscrição e sem registo. O Papel é uma aplicação grátis para digitalizar documentos com o telemóvel e guardá-los em PDF, com um aspeto limpo e fácil de ler. Inclui ainda leitor de QR Code e reconhecimento de texto.
+
+📄 DIGITALIZAR DOCUMENTOS EM PDF
+• Digitalize faturas, recibos, contratos, certificados, apontamentos, o Cartão de Cidadão ou o currículo
+• As margens da folha são detetadas automaticamente; depois pode recortar, rodar e limpar as sombras
+• Até 50 páginas em cada digitalização
+• Crie também um PDF a partir das fotografias da galeria
+
+✍️ ASSINAR E PREENCHER
+• Desenhe a sua assinatura e coloque-a na página
+• Acrescente texto ou a data para preencher formulários sem os imprimir
+
+🔒 PDF PRONTOS A ENVIAR
+• Proteja o PDF com palavra-passe antes de partilhar um extrato bancário ou um relatório médico
+• Junte vários PDF num só ou divida um documento longo
+• Reduza o tamanho do PDF para o enviar por WhatsApp ou e-mail
+• Guarde as páginas como imagens JPG
+
+🔤 COPIAR TEXTO DE IMAGENS (OCR)
+• Copie o texto de um documento digitalizado em vez de o voltar a escrever
+• Exporte para Word (.docx) e continue a editar
+• Reconhece português, inglês, francês e outras línguas de alfabeto latino, além de hindi, chinês, japonês e coreano
+• Pesquise uma palavra e encontre o documento onde ela aparece
+
+🔳 LEITOR DE QR CODE E CÓDIGOS DE BARRAS
+• Leia QR Codes com ligações, contactos, números de telefone e redes Wi-Fi
+• Veja e copie a palavra-passe do Wi-Fi incluída no código
+• Leia os códigos de barras dos produtos
+• Consulte no histórico os códigos que já leu
+
+➕ CRIAR QR CODE
+• Crie um QR Code com uma ligação, um texto, um número de telefone ou o Wi-Fi de casa
+• Partilhe-o como imagem ou imprima-o
+
+⚡ SEMPRE À MÃO
+• Abra o scanner PDF a partir do widget no ecrã principal ou das definições rápidas
+• Faça uma cópia de segurança de tudo num único ficheiro
+
+🛡️ PRIVACIDADE
+• O digitalizador funciona sem ligação à Internet
+• Os documentos ficam no seu telemóvel, a menos que decida partilhá-los
+• Não é preciso criar conta
+• A aplicação faz apenas contagens de utilização anónimas, que pode desativar
+
+O scanner e o reconhecimento de texto utilizam o Google ML Kit através dos Serviços do Google Play.
+
+❤️ CRIADO PELA NAVGURUKUL
+O Papel é grátis porque é feito pela NavGurukul, uma organização sem fins lucrativos que dá formação gratuita em tecnologia a jovens de famílias pobres da Índia. Se quiser apoiar este trabalho, pode fazer um donativo em navgurukul.org/donate

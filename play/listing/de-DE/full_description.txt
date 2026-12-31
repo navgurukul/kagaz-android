@@ -1,0 +1,46 @@
+Papier ist ein Dokumentenscanner fürs Handy: ohne Werbung, ohne Abo, ohne Anmeldung. Damit kannst du Dokumente scannen und als PDF speichern, Text aus Bildern kopieren und QR-Codes lesen. Alle Funktionen sind kostenlos, und deine Unterlagen bleiben auf deinem Handy.
+
+📄 DOKUMENTE SCANNEN UND ALS PDF SPEICHERN
+• Dokumente scannen mit dem Handy: Rechnungen, Kassenbons, Verträge, Zeugnisse, Ausweise oder Mitschriften
+• Der PDF-Scanner erkennt die Ränder automatisch
+• Seiten zuschneiden, drehen und Schatten entfernen
+• Bis zu 50 Seiten pro Scan in einer einzigen PDF-Datei
+• Fotos aus der Galerie in PDF umwandeln
+
+✍️ PDF UNTERSCHREIBEN UND AUSFÜLLEN
+• Unterschrift mit dem Finger zeichnen und auf der Seite platzieren, zum Beispiel im Mietvertrag
+• Formulare ausfüllen: Name, Datum oder anderen Text einfügen
+
+🗂 PDF BEARBEITEN UND TEILEN
+• PDF mit Passwort schützen, bevor du Kontoauszüge oder Arztberichte verschickst
+• Mehrere Scans zu einer PDF zusammenfügen oder eine PDF teilen
+• PDF verkleinern, damit sie in eine E-Mail oder WhatsApp-Nachricht passt
+• Als Word-Datei (.docx) exportieren oder Seiten als JPG speichern
+
+🔤 TEXTERKENNUNG (OCR)
+• Text aus Scans und Fotos kopieren, statt ihn abzutippen
+• Liest Deutsch, Englisch und andere Sprachen in lateinischer Schrift, außerdem Hindi, Marathi, Nepali, Sanskrit, Chinesisch, Japanisch und Koreanisch
+• Die Suche findet auch Wörter, die in deinen gescannten Dokumenten stehen
+
+🔳 QR-CODE-SCANNER UND BARCODE-SCANNER
+• QR-Code scannen: Links, Kontakte, Telefonnummern und WLAN
+• WLAN-Passwort aus dem QR-Code anzeigen
+• Barcodes auf Produkten lesen
+• Im Verlauf findest du frühere QR-Codes wieder
+
+➕ QR-CODE ERSTELLEN
+• Eigene QR-Codes für Links, Texte, Telefonnummern oder das WLAN für deine Gäste
+
+⚡ SCHNELL ZUR HAND
+• Widget für den Startbildschirm und Kacheln für die Schnelleinstellungen
+• Alles in einer einzigen Datei sichern, zum Beispiel vor dem Handywechsel
+
+🔒 DEINE DOKUMENTE BLEIBEN BEI DIR
+• Der Scanner funktioniert offline
+• Dokumente verlassen dein Handy nur, wenn du sie selbst teilst
+• Kein Konto nötig; die anonyme Nutzungsstatistik lässt sich abschalten
+
+Scan und Texterkennung nutzen Google ML Kit über die Google Play-Dienste.
+
+❤️ VON NAVGURUKUL
+Hinter Papier steht NavGurukul, eine gemeinnützige Organisation. Sie ermöglicht jungen Menschen aus armen Familien in Indien eine kostenlose Ausbildung in Technik und IT. Deshalb kostet die App nichts. Wenn du diese Arbeit unterstützen möchtest, freuen wir uns über eine Spende: navgurukul.org/donate

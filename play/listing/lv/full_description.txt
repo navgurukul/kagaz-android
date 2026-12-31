@@ -1,0 +1,47 @@
+Papīrs ir dokumentu skeneris tavam telefonam: bez reklāmām, bez abonementa un bez reģistrācijas. Skenē dokumentus PDF formātā, kopē tekstu no attēliem un nolasi QR kodus. Viss ir bez maksas, un tavi dokumenti paliek tavā telefonā.
+
+📄 DOKUMENTU SKENĒŠANA PDF FORMĀTĀ
+• Ar telefona kameru noskenē rēķinus, čekus, līgumus, diplomus, pierakstus vai ID karti
+• PDF skeneris automātiski atrod lapas malas
+• Apgriez, pagriez un noņem ēnas
+• Līdz 50 lapām vienā skenēšanas reizē un vienā PDF failā
+• Izveido PDF arī no galerijā saglabātām fotogrāfijām
+
+✍️ PARAKSTI UN AIZPILDI
+• Uzzīmē parakstu ar pirkstu un novieto to lapā, piemēram, īres līgumā
+• Aizpildi veidlapas: pievieno vārdu, datumu vai citu tekstu
+• Uzzīmēts paraksts neaizstāj drošu elektronisko parakstu
+
+🗂 DARBS AR PDF FAILIEM
+• Aizsargā PDF ar paroli, pirms sūti algas lapiņu vai konta izrakstu
+• Apvieno vairākus skenētus dokumentus vienā PDF vai sadali PDF pa daļām
+• Samazini PDF faila izmēru, lai to būtu viegli nosūtīt e-pastā vai WhatsApp
+• Eksportē uz Word (.docx) vai saglabā lapas kā JPG attēlus
+
+🔤 TEKSTA ATPAZĪŠANA (OCR)
+• Kopē tekstu no skenētas lapas vai fotogrāfijas, nevis pārraksti to ar roku
+• Lasa latviešu, angļu un citas valodas ar latīņu burtiem, kā arī hindi, maratu, nepāliešu, sanskrita, ķīniešu, japāņu un korejiešu tekstus
+• Meklēšana atrod vārdus arī skenēto dokumentu saturā
+
+🔳 QR KODA SKENERIS UN SVĪTRKODU LASĪTĀJS
+• Noskenē QR kodu ar saiti, kontaktu, tālruņa numuru vai Wi-Fi tīklu
+• Apskati Wi-Fi paroli, kas ierakstīta QR kodā
+• Nolasi svītrkodus uz precēm
+• Iepriekš nolasītie QR kodi paliek vēsturē
+
+➕ IZVEIDOT QR KODU
+• Izveido savu QR kodu saitei, tekstam, tālruņa numuram vai viesu Wi-Fi
+
+⚡ VIENMĒR PA ROKAI
+• Logrīks sākuma ekrānā un pogas ātrajos iestatījumos
+• Visa dublējums vienā failā, kas noder, mainot telefonu
+
+🔒 TAVI DOKUMENTI PALIEK PIE TEVIS
+• Skeneris darbojas bez interneta
+• Dokumenti tiek nosūtīti no telefona tikai tad, ja tu ar tiem dalies
+• Konts nav vajadzīgs, un anonīmo lietošanas statistiku var izslēgt
+
+Labi zināt: skenēšanai un teksta atpazīšanai tiek izmantots Google ML Kit ar Google Play pakalpojumu starpniecību.
+
+❤️ VEIDOJIS NAVGURUKUL
+Lietotni Papīrs veido NavGurukul, bezpeļņas organizācija, kas jauniešiem no trūcīgām ģimenēm Indijā sniedz bezmaksas izglītību tehnoloģiju jomā. Tāpēc arī lietotne ir bez maksas. Ja vēlies atbalstīt šo darbu, ziedo vietnē navgurukul.org/donate

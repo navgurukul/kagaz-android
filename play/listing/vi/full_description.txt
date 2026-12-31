@@ -1,0 +1,50 @@
+Không quảng cáo, không thu phí hằng tháng, không cần đăng ký tài khoản. Giấy là ứng dụng quét tài liệu bằng điện thoại: chụp một tấm là có ngay file PDF rõ nét. Scan PDF, nhận dạng chữ, ký tên và quét mã QR đều nằm trong một app, tất cả đều miễn phí và dùng được cả khi không có mạng.
+
+📄 Quét tài liệu thành PDF
+• Scan căn cước công dân, hóa đơn, hợp đồng, bằng cấp, CV, bài tập và trang sách
+• Tự nhận mép giấy, cho phép cắt, xoay và xóa bóng mờ
+• Quét đến 50 trang mỗi lần và gộp thành một file PDF
+• Chuyển ảnh có sẵn trong điện thoại sang PDF
+• Lưu từng trang thành ảnh JPG
+
+✍️ Ký PDF, đóng dấu và chèn watermark
+• Mở PDF từ điện thoại, Drive hoặc WhatsApp rồi thêm chữ ký, chữ ký tắt hoặc con dấu ở bất kỳ đâu
+• Lưu chữ ký, chữ ký tắt và con dấu một lần: tự vẽ, hoặc chụp ảnh trên giấy trắng
+• Ký tắt mọi trang chỉ với một chạm
+• Chèn watermark lên bản sao, như "Bản sao" hoặc chữ của riêng bạn; bản gốc vẫn giữ nguyên
+
+📑 Công cụ PDF tiện dụng
+• Đặt mật khẩu cho file PDF trước khi gửi giấy tờ quan trọng
+• Vẽ chữ ký một lần rồi đặt vào bất cứ chỗ nào trên trang
+• Thêm chữ và ngày tháng để điền đơn, tờ khai mà không cần in ra
+• Chuyển bản scan sang Word (.docx) để chỉnh sửa tiếp
+• Ghép nhiều file PDF hoặc tách một file thành nhiều phần
+• Tạo file PDF nhẹ hơn để gửi qua Zalo, WhatsApp hay email
+
+🔤 Nhận dạng chữ (OCR)
+• Lấy chữ từ bản scan và từ ảnh, rồi sao chép để dùng ngay
+• Đọc được tiếng Việt, tiếng Anh và các ngôn ngữ dùng chữ Latinh, cùng tiếng Trung, Nhật, Hàn và Hindi
+• Ô tìm kiếm tìm được cả từ nằm bên trong bản scan, nên tìm lại giấy tờ cũ rất nhanh
+
+🔳 Quét mã QR và mã vạch
+• Quét mã QR chứa liên kết, Wi-Fi, danh bạ, số điện thoại và quét mã vạch sản phẩm
+• Quét mã QR Wi-Fi để xem và sao chép mật khẩu
+• Lịch sử quét mã QR được lưu trong máy để bạn xem lại
+
+➕ Tạo mã QR
+• Tạo mã QR cho liên kết, văn bản, số điện thoại hoặc Wi-Fi
+• Khách đến nhà hay đến quán chỉ cần quét là vào được Wi-Fi
+
+⚡ Mở là quét được ngay
+• Tiện ích trên màn hình chính và nút trong bảng cài đặt nhanh giúp bạn scan tài liệu chỉ với một chạm
+• Sao lưu mọi thứ vào một file, đổi điện thoại cũng yên tâm
+
+🔒 Giấy tờ ở lại trong máy bạn
+• Tài liệu không rời khỏi điện thoại, trừ khi chính bạn chia sẻ
+• Không cần tài khoản, scan PDF được cả khi ngoại tuyến
+• Có thể tắt phần thống kê sử dụng ẩn danh bất cứ lúc nào
+
+Tính năng quét và nhận dạng chữ dùng Google ML Kit thông qua Dịch vụ Google Play.
+
+❤️ Do NavGurukul phát triển
+NavGurukul là tổ chức phi lợi nhuận, dạy công nghệ miễn phí cho các bạn trẻ từ những gia đình nghèo ở Ấn Độ. Nếu thấy ứng dụng hữu ích, bạn có thể góp một phần nhỏ để giúp các em được đi học: navgurukul.org/donate

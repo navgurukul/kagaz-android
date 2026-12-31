@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android 12+: the saved signature, initials and stamp never go to the cloud backup. A direct phone-to-phone
+     transfer (the person's own new phone) still brings them along. Everything else is as before. -->
+<data-extraction-rules>
+    <cloud-backup>
+        <exclude domain="file" path="marks/" />
+        <exclude domain="file" path="signature.png" />
+    </cloud-backup>
+</data-extraction-rules>

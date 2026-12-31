@@ -1,0 +1,46 @@
+Papper är en dokumentskanner för mobilen utan reklam, utan prenumeration och utan konto. Skanna dokument till PDF, kopiera text från bilder och läs QR-koder. Allt är gratis och dina papper stannar i din egen telefon.
+
+📄 SKANNA DOKUMENT TILL PDF
+• Skanna dokument med mobilen: fakturor, kvitton, avtal, betyg, intyg, anteckningar eller körkortet
+• PDF-skannern hittar papprets kanter automatiskt
+• Beskär, rotera och ta bort skuggor
+• Upp till 50 sidor per skanning i en och samma PDF
+• Gör också PDF av bilder från galleriet
+
+✍️ SKRIV UNDER OCH FYLL I
+• Rita din underskrift med fingret och placera den på sidan, till exempel på ett hyresavtal
+• Fyll i blanketter med namn, datum eller annan text
+
+🗂 ORDNA OCH DELA DINA PDF:ER
+• Lösenordsskydda en PDF innan du skickar lönespecifikationen eller ett kontoutdrag
+• Slå ihop flera skanningar till en PDF eller dela upp en PDF
+• Gör PDF:en mindre så att den är lätt att mejla eller skicka på WhatsApp
+• Exportera till Word (.docx) eller spara sidor som JPG
+
+🔤 TEXTIGENKÄNNING (OCR)
+• Kopiera text från en skanning eller bild i stället för att skriva av den
+• Läser svenska, engelska och andra språk med latinska bokstäver samt hindi, marathi, nepali, sanskrit, kinesiska, japanska och koreanska
+• Sök på ett ord och hitta det inne i dina skannade dokument
+
+🔳 QR-KODLÄSARE OCH STRECKKODSLÄSARE
+• Skanna en QR-kod med länkar, kontakter, telefonnummer eller wifi
+• Se wifi-lösenordet som finns i QR-koden
+• Läs streckkoder på varor
+• Tidigare QR-koder finns kvar i historiken
+
+➕ SKAPA QR-KOD
+• Gör en egen QR-kod för en länk, en text, ett telefonnummer eller wifi till gästerna
+
+⚡ SNABBT TILL HANDS
+• Widget på hemskärmen och knappar i snabbinställningarna
+• Säkerhetskopiera allt till en enda fil, bra när du byter telefon
+
+🔒 DINA DOKUMENT STANNAR HOS DIG
+• Skannern fungerar offline
+• Dokumenten lämnar telefonen bara när du själv delar dem
+• Du behöver inget konto och kan stänga av den anonyma användningsstatistiken
+
+Skanning och textigenkänning använder Google ML Kit via Google Play-tjänster.
+
+❤️ FRÅN NAVGURUKUL
+Papper görs av NavGurukul, en ideell organisation som ger unga från fattiga familjer i Indien gratis utbildning i teknik. Det är därför appen är gratis. Vill du stödja arbetet? Ge en gåva på navgurukul.org/donate

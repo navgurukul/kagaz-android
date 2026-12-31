@@ -1,0 +1,1 @@
+Scanner un document en PDF, sans pub : signature, Word et lecteur QR code.

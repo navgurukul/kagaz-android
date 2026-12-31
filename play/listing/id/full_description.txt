@@ -1,0 +1,50 @@
+Tanpa iklan, tanpa langganan, tanpa daftar akun. Kertas adalah aplikasi scan dokumen lewat HP: cukup foto, dan dokumenmu jadi file PDF yang bersih dan mudah dibaca. Scanner PDF, OCR, tanda tangan, dan scan QR Code ada dalam satu aplikasi. Semua fiturnya gratis dan tetap bisa dipakai saat offline.
+
+📄 Scan dokumen ke PDF
+• Scan KTP, KK, ijazah, kuitansi, faktur, surat kontrak, CV, catatan, dan halaman buku
+• Tepi kertas terdeteksi otomatis, lalu bisa dipotong, diputar, dan dibersihkan dari bayangan
+• Scan sampai 50 halaman sekaligus jadi satu PDF
+• Ubah foto dari galeri jadi PDF
+• Simpan halaman sebagai gambar JPG
+
+✍️ Tanda tangan PDF, stempel, dan watermark
+• Buka PDF dari HP, Drive, atau WhatsApp, lalu bubuhkan tanda tangan, paraf, atau stempel di mana saja
+• Simpan tanda tangan, paraf, dan stempel sekali saja: gambar sendiri, atau foto di atas kertas putih
+• Paraf di setiap halaman dengan satu ketukan
+• Beri watermark pada salinan, misalnya "Salinan" atau kata-katamu sendiri; dokumen asli tetap utuh
+
+📑 Alat PDF yang sering dibutuhkan
+• Kunci PDF dengan kata sandi sebelum mengirim KTP atau slip gaji
+• Buat tanda tangan sekali, lalu letakkan di bagian mana pun pada halaman
+• Tambahkan teks dan tanggal untuk mengisi formulir tanpa perlu dicetak
+• Ubah hasil scan ke Word (.docx) supaya bisa diedit lagi
+• Gabungkan beberapa PDF atau pisahkan satu PDF
+• Perkecil ukuran PDF agar ringan dikirim lewat WhatsApp atau email
+
+🔤 OCR: salin teks dari dokumen
+• Ambil teks dari hasil scan dan foto, lalu salin
+• Membaca bahasa Indonesia, Inggris, dan bahasa lain berhuruf Latin, juga Mandarin, Jepang, Korea, dan Hindi
+• Pencarian bisa menemukan kata di dalam hasil scan, jadi dokumen lama cepat ketemu
+
+🔳 Scan QR Code dan barcode
+• Scan QR Code berisi link, Wi-Fi, kontak, dan nomor telepon, serta barcode produk
+• Scan QR Code Wi-Fi untuk melihat dan menyalin kata sandinya
+• Riwayat scan QR Code tersimpan di HP dan bisa dilihat lagi kapan saja
+
+➕ Buat QR Code
+• Buat QR Code untuk link, teks, nomor telepon, atau Wi-Fi
+• Tamu di rumah atau pelanggan di warung tinggal scan untuk terhubung ke Wi-Fi
+
+⚡ Sekali ketuk langsung scan
+• Widget di layar utama dan tombol di setelan cepat membuka scanner PDF dalam sekejap
+• Cadangkan semuanya ke satu file, jadi lebih tenang saat ganti HP
+
+🔒 Dokumen tetap di HP kamu
+• Dokumen tidak keluar dari HP kecuali kamu sendiri yang membagikannya
+• Tidak perlu akun, dan scan dokumen tetap jalan tanpa internet
+• Statistik penggunaan anonim bisa dimatikan kapan saja
+
+Fitur scan dan OCR memakai Google ML Kit melalui layanan Google Play.
+
+❤️ Dibuat oleh NavGurukul
+NavGurukul adalah lembaga nirlaba yang memberikan pendidikan teknologi gratis bagi anak muda dari keluarga kurang mampu di India. Kalau aplikasi ini bermanfaat, kamu bisa ikut membantu mereka belajar lewat donasi di navgurukul.org/donate

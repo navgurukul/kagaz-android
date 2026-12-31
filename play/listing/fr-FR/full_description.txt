@@ -1,0 +1,48 @@
+Sans pub, sans abonnement et sans inscription. Papier est une application gratuite pour scanner un document avec votre téléphone et obtenir un PDF propre et lisible. Elle sert aussi de lecteur QR code et copie le texte de vos pages.
+
+📄 SCANNER UN DOCUMENT EN PDF
+• Scannez factures, tickets, quittances de loyer, bulletins de paie, contrats, cours, CV ou carte d'identité
+• Le scanner PDF repère les bords de la feuille ; vous pouvez ensuite recadrer, pivoter et effacer les ombres
+• Jusqu'à 50 pages par scan
+• Créez aussi un PDF à partir des photos de votre galerie
+
+✍️ SIGNER ET REMPLIR
+• Dessinez votre signature et placez-la sur la page
+• Ajoutez du texte ou la date pour remplir un formulaire sans l'imprimer
+
+🔒 DES PDF PRÊTS À ENVOYER
+• Protégez un PDF par mot de passe avant d'envoyer un relevé bancaire ou un document médical
+• Fusionnez plusieurs PDF ou divisez un fichier trop long
+• Réduisez la taille du PDF pour l'envoyer par WhatsApp ou par e-mail
+• Enregistrez les pages en images JPG
+
+🔤 COPIER LE TEXTE D'UNE PHOTO (OCR)
+• Copiez le texte d'un document scanné au lieu de tout retaper
+• Exportez vers Word (.docx) pour continuer à le modifier
+• Reconnaît le français, l'anglais, l'espagnol et les autres langues en alphabet latin, ainsi que le hindi, le chinois, le japonais et le coréen
+• Tapez un mot pour retrouver le document qui le contient
+
+🔳 LECTEUR QR CODE ET CODE-BARRES
+• Lisez les QR codes : liens, contacts, numéros de téléphone, réseaux Wi-Fi
+• Affichez et copiez le mot de passe Wi-Fi contenu dans le code
+• Lisez les codes-barres des produits
+• Retrouvez vos anciens scans dans l'historique
+
+➕ CRÉER UN QR CODE
+• Créez un QR code pour un lien, un texte, un numéro ou le Wi-Fi de la maison
+• Partagez-le en image ou imprimez-le
+
+⚡ TOUJOURS SOUS LA MAIN
+• Ouvrez le scanner depuis le widget de l'écran d'accueil ou les réglages rapides
+• Sauvegardez tout dans un seul fichier
+
+🛡️ VOS DOCUMENTS RESTENT CHEZ VOUS
+• Le scanner de documents fonctionne sans connexion Internet
+• Tout reste sur votre téléphone, sauf si vous choisissez de le partager
+• Aucun compte à créer
+• Seules des statistiques d'utilisation anonymes sont comptées, et vous pouvez les désactiver
+
+Le scanner et la reconnaissance de texte utilisent Google ML Kit via les services Google Play.
+
+❤️ CRÉÉE PAR NAVGURUKUL
+Papier est gratuite parce qu'elle est créée par NavGurukul, une association à but non lucratif qui offre une formation gratuite au numérique à des jeunes de familles pauvres en Inde. Pour soutenir son action, vous pouvez faire un don sur navgurukul.org/donate

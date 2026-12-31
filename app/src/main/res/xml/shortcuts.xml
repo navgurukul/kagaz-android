@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut android:shortcutId="scan_doc" android:enabled="true"
+        android:icon="@drawable/ic_shortcut_doc"
+        android:shortcutShortLabel="@string/action_scan_doc">
+        <intent android:action="org.kagaz.scanner.SCAN_DOC"
+            android:targetPackage="org.navgurukul.kagaz"
+            android:targetClass="org.kagaz.scanner.MainActivity" />
+    </shortcut>
+    <shortcut android:shortcutId="scan_qr" android:enabled="true"
+        android:icon="@drawable/ic_shortcut_qr"
+        android:shortcutShortLabel="@string/action_scan_qr">
+        <intent android:action="org.kagaz.scanner.SCAN_QR"
+            android:targetPackage="org.navgurukul.kagaz"
+            android:targetClass="org.kagaz.scanner.MainActivity" />
+    </shortcut>
+</shortcuts>

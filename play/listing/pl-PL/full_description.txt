@@ -1,0 +1,46 @@
+Papier to skaner dokumentów w telefonie. Zrób zdjęcie kartki albo wybierz je z galerii, a aplikacja zamieni je w czysty, wyprostowany PDF. Bez reklam, bez abonamentu i bez zakładania konta: wszystkie funkcje są za darmo.
+
+📄 Skanowanie do PDF telefonem
+• Krawędzie kartki są wykrywane automatycznie, a kadr można poprawić ręcznie
+• Strony łatwo obrócisz i oczyścisz z cieni
+• Do 50 stron w jednym skanie: wystarczy na umowę, notatki czy pracę zaliczeniową
+• Przydatne do faktur, paragonów, umów, dowodu osobistego, CV, zaświadczeń i szkolnych kartek
+
+✍️ Podpisz i wypełnij bez drukarki
+• Narysuj podpis palcem i umieść go w odpowiednim miejscu na stronie
+• Dodaj tekst i datę, żeby wypełnić formularz lub wniosek
+• Zabezpiecz PDF hasłem, jeśli zawiera dane osobowe
+
+🔳 Skaner kodów QR i kreskowych
+• Odczytuje linki, kontakty, numery telefonów i kody produktów
+• Pokazuje hasło do Wi-Fi zapisane w kodzie QR
+• Zapisuje historię, więc zeskanowany kod QR łatwo znajdziesz ponownie
+• Tworzy kody QR z linkiem, tekstem, numerem telefonu lub siecią Wi-Fi
+
+🔍 Rozpoznawanie tekstu (OCR)
+• Skopiuj tekst ze skanu, zamiast go przepisywać
+• Wyszukuj słowa w zeskanowanych dokumentach
+• Rozpoznaje polski, angielski i inne języki zapisywane alfabetem łacińskim, a także hindi, chiński, japoński i koreański
+• Zapisz dokument w formacie Word (.docx)
+
+🗂️ Narzędzia PDF
+• Połącz kilka plików PDF w jeden albo podziel duży plik na części
+• Zmniejsz PDF, żeby łatwiej wysłać go przez WhatsApp lub e-mailem
+• Zapisz strony jako JPG
+
+🔒 Dokumenty zostają u Ciebie
+• Skaner dokumentów działa bez internetu
+• Pliki zostają w telefonie, dopóki nie zechcesz ich udostępnić
+• Konto nie jest potrzebne, a anonimowe statystyki użycia można wyłączyć
+• Kopia zapasowa wszystkiego w jednym pliku
+
+🎒 Kiedy się przyda
+Potrzebujesz kopii zaświadczenia, a w pobliżu nie ma drukarki? Otwórz skaner dokumentów, zrób zdjęcie kartki i od razu wyślij PDF. Studentom skanowanie do PDF pomoże zebrać notatki w jednym pliku, a w kawiarni skaner kodów QR otworzy menu i pokaże hasło do Wi-Fi.
+
+⚡ Zawsze pod ręką
+Widżet na ekranie głównym i kafelki w szybkich ustawieniach otwierają skaner dokumentów jednym dotknięciem.
+
+Aplikacja korzysta z Google ML Kit przez Usługi Google Play.
+
+❤️ Kto stworzył aplikację Papier
+Za aplikacją stoi NavGurukul, organizacja non-profit, która zapewnia młodym ludziom z ubogich rodzin w Indiach bezpłatną naukę technologii. Jej pracę możesz wesprzeć tutaj: navgurukul.org/donate

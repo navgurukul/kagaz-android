@@ -1,0 +1,48 @@
+Niente pubblicità, niente abbonamento, niente registrazione. Carta è un'app gratuita per la scansione di documenti con il cellulare: fotografi un foglio e ottieni un PDF pulito, pronto da inviare. È anche un lettore QR code e copia il testo dalle pagine.
+
+📄 SCANNER PDF SUL CELLULARE
+• Scansiona bollette, fatture, scontrini, contratti, appunti, certificati, il CV o la carta d'identità
+• I bordi del foglio vengono riconosciuti in automatico; poi puoi ritagliare, ruotare e togliere le ombre
+• Fino a 50 pagine per ogni scansione
+• Trasforma in PDF anche le foto che hai già in galleria
+
+✍️ FIRMARE E COMPILARE
+• Disegna la tua firma e mettila sulla pagina
+• Aggiungi testo o data per compilare un modulo senza stamparlo
+
+🔒 PDF PRONTI DA INVIARE
+• Proteggi il PDF con una password prima di mandare un estratto conto o un referto medico
+• Unisci più PDF o dividi un documento lungo
+• Riduci le dimensioni del PDF per inviarlo su WhatsApp o via email
+• Salva le pagine come immagini JPG
+
+🔤 DA FOTO A TESTO (OCR)
+• Copia il testo di un documento scansionato senza riscriverlo
+• Esporta in Word (.docx) e continua a modificarlo
+• Riconosce italiano, inglese e altre lingue con alfabeto latino, oltre a hindi, cinese, giapponese e coreano
+• Cerca una parola e ritrova il documento che la contiene
+
+🔳 LETTORE QR CODE E CODICI A BARRE
+• Leggi i QR code di link, contatti, numeri di telefono e reti Wi-Fi
+• Vedi e copia la password del Wi-Fi contenuta nel codice
+• Leggi i codici a barre dei prodotti
+• Ritrova nella cronologia i codici già letti
+
+➕ CREARE QR CODE
+• Crea un QR code per un link, un testo, un numero di telefono o il Wi-Fi di casa
+• Condividilo come immagine oppure stampalo
+
+⚡ SEMPRE A PORTATA DI MANO
+• Apri lo scanner dal widget nella schermata Home o dalle impostazioni rapide
+• Fai il backup di tutto in un unico file
+
+🛡️ I TUOI DOCUMENTI RESTANO TUOI
+• Lo scanner documenti funziona anche senza Internet
+• Tutto resta sul tuo telefono, a meno che tu non decida di condividerlo
+• Non serve creare un account
+• L'app conta solo in forma anonima quali funzioni vengono usate, e puoi disattivare questo conteggio
+
+La scansione e il riconoscimento del testo usano Google ML Kit tramite Google Play Services.
+
+❤️ FATTA DA NAVGURUKUL
+Carta è gratuita perché la realizza NavGurukul, un'organizzazione non profit che offre formazione gratuita in campo tecnologico a giovani di famiglie povere in India. Se vuoi sostenere il suo lavoro, puoi fare una donazione su navgurukul.org/donate

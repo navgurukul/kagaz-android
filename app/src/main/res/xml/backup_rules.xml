@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android 11 and older: everything is backed up as before, except the saved signature, initials and stamp. -->
+<full-backup-content>
+    <exclude domain="file" path="marks/" />
+    <exclude domain="file" path="signature.png" />
+</full-backup-content>

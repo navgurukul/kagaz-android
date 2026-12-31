@@ -1,0 +1,47 @@
+„Popierius“ – tai dokumentų skeneris telefone: be reklamų, be prenumeratos ir be registracijos. Skenuokite dokumentus į PDF, kopijuokite tekstą iš nuotraukų ir nuskaitykite QR kodus. Viskas nemokama, o jūsų dokumentai lieka jūsų telefone.
+
+📄 DOKUMENTŲ SKENAVIMAS Į PDF
+• Telefono kamera nuskenuokite sąskaitas, čekius, sutartis, diplomus, konspektus ar asmens tapatybės kortelę
+• PDF skeneris pats atpažįsta lapo kraštus
+• Apkirpkite, pasukite ir pašalinkite šešėlius
+• Iki 50 puslapių vienu skenavimu į vieną PDF failą
+• PDF galima sukurti ir iš galerijoje esančių nuotraukų
+
+✍️ PASIRAŠYKITE IR UŽPILDYKITE
+• Nupieškite parašą pirštu ir padėkite jį reikiamoje vietoje, pavyzdžiui, nuomos sutartyje
+• Pildykite formas: įrašykite vardą, datą ar kitą tekstą
+• Nupieštas parašas nepakeičia kvalifikuoto elektroninio parašo
+
+🗂 DARBAS SU PDF FAILAIS
+• Apsaugokite PDF slaptažodžiu prieš siųsdami algalapį ar banko sąskaitos išrašą
+• Sujunkite kelis skenuotus dokumentus į vieną PDF arba padalykite PDF
+• Sumažinkite PDF, kad būtų lengva siųsti el. paštu ar per „WhatsApp“
+• Eksportuokite į „Word“ (.docx) arba išsaugokite puslapius kaip JPG
+
+🔤 TEKSTO ATPAŽINIMAS (OCR)
+• Nukopijuokite tekstą iš skenuoto lapo ar nuotraukos, užuot jį perrašinėję
+• Atpažįsta lietuvių, anglų ir kitas kalbas lotyniškais rašmenimis, taip pat hindi, maratų, nepaliečių, sanskrito, kinų, japonų ir korėjiečių kalbas
+• Paieška randa žodžius ir skenuotų dokumentų viduje
+
+🔳 QR KODO IR BRŪKŠNINIO KODO SKAITYTUVAS
+• Nuskaitykite QR kodą su nuoroda, kontaktu, telefono numeriu ar „Wi-Fi“ tinklu
+• Pamatykite „Wi-Fi“ slaptažodį, įrašytą QR kode
+• Skaitykite brūkšninius kodus ant prekių
+• Anksčiau nuskaitytus QR kodus rasite istorijoje
+
+➕ SUKURTI QR KODĄ
+• Susikurkite QR kodą nuorodai, tekstui, telefono numeriui ar svečių „Wi-Fi“
+
+⚡ VISADA PO RANKA
+• Valdiklis pradžios ekrane ir mygtukai sparčiuosiuose nustatymuose
+• Viso turinio atsarginė kopija viename faile – patogu keičiant telefoną
+
+🔒 JŪSŲ DOKUMENTAI LIEKA PAS JUS
+• PDF skaitytuvas veikia be interneto
+• Dokumentai iškeliauja iš telefono tik tada, kai patys jais pasidalijate
+• Paskyros nereikia, o anoniminę naudojimo statistiką galima išjungti
+
+Verta žinoti: skenavimui ir teksto atpažinimui naudojamas „Google ML Kit“ per „Google Play“ paslaugas.
+
+❤️ SUKŪRĖ „NAVGURUKUL“
+„Popierių“ kuria „NavGurukul“ – ne pelno organizacija, suteikianti jaunimui iš neturtingų Indijos šeimų nemokamą išsilavinimą technologijų srityje. Todėl ir programėlė nemokama. Jei norite paremti šį darbą, paaukoti galite svetainėje navgurukul.org/donate

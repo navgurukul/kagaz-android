@@ -1,0 +1,46 @@
+Papir je skener dokumenata u vašem mobitelu. Fotografirajte list ili odaberite sliku iz galerije i dobit ćete čist i izravnan PDF. Bez oglasa, bez pretplate i bez registracije: sve su funkcije besplatne.
+
+📄 PDF skener: od fotografije do gotovog dokumenta
+• Rubovi lista prepoznaju se automatski, a obrezivanje možete popraviti ručno
+• Jednostavno okrenite stranice i uklonite sjene
+• Do 50 stranica u jednom skenu: dovoljno za ugovor, bilješke ili seminarski rad
+• Praktično za osobnu iskaznicu, račune, ugovore, životopis, potvrde, svjedodžbe i školske papire
+
+✍️ Potpišite i ispunite bez pisača
+• Nacrtajte potpis prstom i stavite ga na pravo mjesto na stranici
+• Dodajte tekst i datum kako biste ispunili obrazac ili zahtjev
+• Zaštitite PDF lozinkom ako sadrži osobne podatke
+
+🔳 Čitač QR kodova i barkodova
+• Čita poveznice, kontakte, telefonske brojeve i kodove proizvoda
+• Prikazuje lozinku za Wi-Fi zapisanu u QR kodu
+• Čuva povijest, pa svaki skenirani QR kod lako ponovno pronađete
+• Izrađuje QR kod za poveznicu, tekst, telefon ili Wi-Fi mrežu
+
+🔍 Prepoznavanje teksta (OCR)
+• Kopirajte tekst sa skena umjesto da ga prepisujete
+• Pretražujte riječi unutar skeniranih dokumenata
+• Prepoznaje hrvatski, engleski i druge jezike na latinici, kao i hindski, kineski, japanski i korejski
+• Spremite dokument kao Word datoteku (.docx)
+
+🗂️ Rad s PDF-om
+• Spojite više PDF dokumenata u jedan ili podijelite veliki na dijelove
+• Smanjite PDF kako biste ga lakše poslali WhatsAppom ili e-poštom
+• Spremite stranice kao JPG
+
+🔒 Dokumenti ostaju kod vas
+• Skener dokumenata radi i bez interneta
+• Sve ostaje na mobitelu dok sami ne odlučite nešto podijeliti
+• Korisnički račun nije potreban, a anonimnu statistiku korištenja možete isključiti
+• Sigurnosna kopija svega u jednoj datoteci
+
+🎒 Kad će vam dobro doći
+Trebate kopiju potvrde, a pisača nema u blizini? Otvorite skener dokumenata, fotografirajte papir i odmah pošaljite PDF. Studentima PDF skener pomaže skupiti bilješke u jedan dokument, a u kafiću čitač QR kodova otvara meni i prikazuje lozinku za Wi-Fi. Skeniranje dokumenata tako možete obaviti bilo gdje.
+
+⚡ Uvijek pri ruci
+Widget na početnom zaslonu i gumbi u brzim postavkama otvaraju PDF skener jednim dodirom.
+
+Aplikacija koristi Google ML Kit putem Google Play usluga.
+
+❤️ Tko stoji iza Papira
+Aplikaciju je izradio NavGurukul, neprofitna organizacija koja mladima iz siromašnih obitelji u Indiji pruža besplatno obrazovanje u području tehnologije. Njihov rad možete podržati donacijom: navgurukul.org/donate

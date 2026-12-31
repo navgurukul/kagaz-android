@@ -1,0 +1,46 @@
+Papier is een documentscanner voor je telefoon, zonder reclame, zonder abonnement en zonder account. Je kunt er documenten mee scannen en als PDF opslaan, tekst uit foto's kopiëren en QR-codes lezen. Alles is gratis en je papieren blijven op je eigen telefoon.
+
+📄 DOCUMENTEN SCANNEN NAAR PDF
+• Documenten scannen met je telefoon: facturen, bonnetjes, contracten, diploma's, aantekeningen of je ID-kaart
+• De PDF-scanner herkent de randen vanzelf
+• Pagina's bijsnijden, draaien en schaduwen weghalen
+• Tot 50 pagina's per scan in één PDF
+• Ook foto's uit je galerij omzetten naar PDF
+
+✍️ PDF ONDERTEKENEN EN INVULLEN
+• Teken je handtekening met je vinger en zet hem op de juiste plek, bijvoorbeeld onder een huurcontract
+• Formulieren invullen: voeg je naam, de datum of andere tekst toe
+
+🗂 PDF BEWERKEN EN DELEN
+• Zet een wachtwoord op je PDF voordat je een loonstrook of bankafschrift verstuurt
+• Scans samenvoegen tot één PDF, of een PDF splitsen
+• PDF kleiner maken voor e-mail of WhatsApp
+• Exporteren naar Word (.docx) of pagina's opslaan als JPG
+
+🔤 TEKST HERKENNEN (OCR)
+• Kopieer tekst uit een scan of foto, dan hoef je niets over te typen
+• Leest Nederlands, Engels en andere talen in Latijns schrift, plus Hindi, Marathi, Nepalees, Sanskriet, Chinees, Japans en Koreaans
+• Zoek op een woord en vind het terug in je gescande documenten
+
+🔳 QR-CODE SCANNER EN BARCODESCANNER
+• QR-code scannen voor links, contacten, telefoonnummers en wifi
+• Bekijk het wifi-wachtwoord dat in de QR-code staat
+• Scan de streepjescode op producten
+• Eerdere QR-codes vind je terug in de geschiedenis
+
+➕ QR-CODE MAKEN
+• Maak zelf een QR-code voor een link, tekst, telefoonnummer of de wifi voor je gasten
+
+⚡ SNEL BIJ DE HAND
+• Widget op je startscherm en tegels in de snelle instellingen
+• Maak een back-up van alles in één bestand, handig als je een nieuwe telefoon krijgt
+
+🔒 JOUW DOCUMENTEN BLIJVEN VAN JOU
+• De scanner werkt offline
+• Documenten verlaten je telefoon alleen als je ze zelf deelt
+• Je hoeft geen account aan te maken en je kunt de anonieme gebruiksstatistieken uitzetten
+
+Scannen en tekstherkenning werken met Google ML Kit via Google Play-services.
+
+❤️ GEMAAKT DOOR NAVGURUKUL
+Papier wordt gemaakt door NavGurukul, een organisatie zonder winstoogmerk. NavGurukul geeft jongeren uit arme gezinnen in India een gratis opleiding in technologie. Daarom is de app gratis. Wil je dat werk steunen? Doneren kan via navgurukul.org/donate

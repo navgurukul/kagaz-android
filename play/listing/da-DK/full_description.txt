@@ -1,0 +1,46 @@
+Papir er en dokumentscanner til mobilen uden reklamer, uden abonnement og uden oprettelse. Scan dokumenter til PDF, kopiér tekst fra billeder, og læs QR-koder. Det hele er gratis, og dine papirer bliver på din egen telefon.
+
+📄 SCAN DOKUMENTER TIL PDF
+• Scan et dokument med kameraet: regninger, kvitteringer, kontrakter, eksamensbeviser, noter eller dit kørekort
+• PDF-scanneren finder selv kanterne på papiret
+• Beskær, rotér og fjern skygger
+• Op til 50 sider pr. scanning i én PDF
+• Lav også en PDF af billeder fra dit galleri
+
+✍️ SKRIV UNDER OG UDFYLD
+• Tegn din underskrift med fingeren, og sæt den ind på siden, for eksempel på en lejekontrakt
+• Udfyld formularer med navn, dato eller anden tekst
+
+🗂 SAML, DEL OG BESKYT DINE PDF'ER
+• Sæt adgangskode på en PDF, før du sender en lønseddel eller et kontoudtog
+• Saml flere scanninger i én PDF, eller del en PDF op
+• Gør PDF'en mindre, så den er nem at sende på mail eller WhatsApp
+• Eksportér til Word (.docx), eller gem siderne som JPG
+
+🔤 TEKSTGENKENDELSE (OCR)
+• Kopiér teksten fra en scanning eller et billede i stedet for at skrive den af
+• Læser dansk, engelsk og andre sprog med latinske bogstaver samt hindi, marathi, nepali, sanskrit, kinesisk, japansk og koreansk
+• Søg efter et ord, og find det inde i dine scannede dokumenter
+
+🔳 QR-KODE SCANNER OG STREGKODESCANNER
+• Scan en QR-kode med links, kontakter, telefonnumre eller wi-fi
+• Se den wi-fi-adgangskode, der ligger i QR-koden
+• Læs stregkoder på varer
+• Find tidligere QR-koder i historikken
+
+➕ QR-KODE GENERATOR
+• Lav din egen QR-kode til links, tekst, telefonnumre og wi-fi, for eksempel til gæster i sommerhuset
+
+⚡ ALTID LIGE VED HÅNDEN
+• Widget til startskærmen og felter i kvikmenuen
+• Sikkerhedskopiér alt i én fil, så du er klar til at skifte telefon
+
+🔒 DINE DOKUMENTER BLIVER HOS DIG
+• Scanneren virker offline
+• Dokumenterne forlader kun telefonen, når du selv deler dem
+• Du skal ikke oprette en konto, og du kan slå den anonyme brugsstatistik fra
+
+Scanning og tekstgenkendelse bruger Google ML Kit via Google Play-tjenester.
+
+❤️ LAVET AF NAVGURUKUL
+Bag Papir står NavGurukul, en nonprofitorganisation, der giver unge fra fattige familier i Indien en gratis uddannelse inden for teknologi. Derfor er appen gratis. Vil du støtte arbejdet, kan du give et bidrag på navgurukul.org/donate

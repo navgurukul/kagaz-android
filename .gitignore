@@ -1,0 +1,12 @@
+.gradle/
+build/
+local.properties
+.idea/
+*.iml
+.kotlin/
+release-builds/
+
+app/google-services.json
+*.jks
+*.keystore
+prompts-for-learning.md

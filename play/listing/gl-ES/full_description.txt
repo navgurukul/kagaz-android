@@ -1,0 +1,48 @@
+Sen anuncios, sen subscrición e sen rexistro. Papel é unha aplicación de balde para escanear documentos co móbil: fas unha foto dunha folla e tes un PDF limpo, listo para enviar. Tamén le e crea códigos QR e copia o texto das páxinas.
+
+📄 ESCÁNER PDF NO MÓBIL
+• Escanea facturas, tíckets, nóminas, contratos, apuntamentos, certificados, o DNI ou o currículo
+• Os bordos da folla detéctanse automaticamente; despois podes recortar, xirar e limpar as sombras
+• Ata 50 páxinas en cada escaneo
+• Converte en PDF as fotos que xa tes na galería
+
+✍️ ASINAR E CUBRIR FORMULARIOS
+• Debuxa a túa sinatura e colócaa na páxina
+• Engade texto ou a data para cubrir un formulario sen imprimilo
+
+🔒 PDF LISTOS PARA ENVIAR
+• Protexe o PDF con contrasinal antes de enviar un extracto do banco ou un informe médico
+• Xunta varios PDF ou divide un documento longo
+• Reduce o tamaño do PDF para mandalo por WhatsApp ou por correo
+• Garda as páxinas como imaxes JPG
+
+🔤 DA FOTO AO TEXTO (OCR)
+• Copia o texto dun documento escaneado sen ter que escribilo de novo
+• Expórtao a Word (.docx) e segue editando
+• Recoñece galego, castelán, inglés e outras linguas con alfabeto latino, ademais de hindi, chinés, xaponés e coreano
+• Busca unha palabra e atopa o documento no que aparece
+
+🔳 LECTOR DE CÓDIGOS QR E CÓDIGOS DE BARRAS
+• Le códigos QR con ligazóns, contactos, teléfonos e redes wifi
+• Mira e copia o contrasinal da wifi que vén no código
+• Le os códigos de barras dos produtos
+• Recupera no historial os códigos que xa liches
+
+➕ CREAR UN CÓDIGO QR
+• Fai un código QR cunha ligazón, un texto, un teléfono ou a wifi da casa
+• Compárteo como imaxe ou imprímeo
+
+⚡ SEMPRE Á MAN
+• Abre o escáner desde o widget da pantalla de inicio ou desde a configuración rápida
+• Fai unha copia de seguranza de todo nun só ficheiro
+
+🛡️ OS DOCUMENTOS SON TEUS
+• Podes escanear documentos sen conexión a internet
+• Todo queda no teu móbil, agás que ti o queiras compartir
+• Non fai falta crear unha conta
+• A aplicación só fai recontos de uso anónimos, e podes desactivalos
+
+O escáner e o recoñecemento de texto usan Google ML Kit a través dos servizos de Google Play.
+
+❤️ FEITA POR NAVGURUKUL
+Papel é de balde porque a fai NavGurukul, unha entidade sen ánimo de lucro que ofrece formación gratuíta en tecnoloxía a mozas e mozos de familias pobres da India. Se queres apoiar o seu traballo, podes facer unha doazón en navgurukul.org/donate

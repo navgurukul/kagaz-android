@@ -1,0 +1,40 @@
+Karatasi ni app ya kuskani hati kwa simu: piga picha ya karatasi yoyote na upate PDF safi inayosomeka vizuri. Ni PDF scanner ya bure, haina matangazo, haina malipo ya kila mwezi na huhitaji kujisajili. Inafanya kazi hata bila intaneti.
+
+📄 Skani hati kuwa PDF
+• Piga picha kwa kamera au chagua picha kwenye simu
+• Inatambua kingo za karatasi yenyewe, na unaweza kukata au kuzungusha ukurasa
+• Inaondoa vivuli ili maandishi yaonekane wazi
+• Hadi kurasa 50 katika skani moja
+• Inafaa kwa kitambulisho, CV, vyeti, risiti, ankara, mikataba, barua na notes za shule
+
+🔍 Nakili maandishi kutoka kwenye picha
+• Nakili maandishi kutoka kwenye hati bila kuyaandika upya
+• Inasoma Kiswahili, Kiingereza na lugha nyingine za herufi za Kilatini, pamoja na Kihindi, Kichina, Kijapani na Kikorea
+• Tafuta neno lolote ndani ya hati ulizoskani
+
+🔳 Soma QR code na barcode
+• Skani msimbo wa QR ili kufungua kiungo, kuhifadhi namba ya mtu au kupiga simu
+• Skani QR code ya Wi-Fi na uone nenosiri lake
+• Soma barcode za bidhaa
+• Rudia misimbo uliyoskani awali kwenye historia
+• Tengeneza QR code ya kiungo, maandishi, namba ya simu au Wi-Fi
+
+✍️ Weka sahihi, jaza fomu, linda faili
+• Chora sahihi yako na uiweke mahali unapotaka kwenye ukurasa
+• Ongeza maandishi au tarehe ili kujaza fomu
+• Funga PDF kwa nenosiri
+• Unganisha PDF kadhaa au igawanye moja
+• Hamisha kwenda Word (.docx) au hifadhi kurasa kama picha za JPG
+• Punguza ukubwa wa PDF ili iwe rahisi kutuma kwa WhatsApp au barua pepe
+
+🔒 Hati zako zinabaki kwako
+• Faili hubaki kwenye simu yako hadi wewe mwenyewe uamue kuzituma
+• Hifadhi nakala ya kila kitu katika faili moja
+• Wijeti ya skrini ya mwanzo na vitufe vya mipangilio ya haraka hukusaidia kuanza kuskani mara moja
+• Tunahesabu matumizi tu bila kujua wewe ni nani, na unaweza kuzima hilo
+
+PDF scanner hii inatumia Google ML Kit kupitia huduma za Google Play.
+
+💛 Kutoka kwa shirika lisilo la faida
+Karatasi imetengenezwa na NavGurukul, shirika lisilo la faida linalowapa vijana kutoka familia maskini nchini India elimu ya teknolojia bila malipo. Kama app imekusaidia, unaweza kuchangia hapa:
+navgurukul.org/donate

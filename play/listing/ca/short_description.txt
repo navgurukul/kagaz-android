@@ -1,0 +1,1 @@
+Escaneja documents sense anuncis: crea PDF, signa'ls i llegeix codis QR.

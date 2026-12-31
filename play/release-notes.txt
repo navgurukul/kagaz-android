@@ -1,0 +1,7 @@
+# "What's new" on Google Play for the next release. Lines starting with # are ignored.
+#
+# Whoever pushes to main (you or a coding agent) updates this file IN THE SAME PUSH: what changed since the last
+# release, written for people who use Kagaz. Short "- " lines, plain friendly English, max 500 characters. Only things
+# a user can see or feel. Never paste commit messages; never mention code, tools, builds, tests, commits, AI or Claude.
+# If the app changed and this file did not, the release job stops and asks for notes.
+- No more rating pop-up after your third scan. Instead, once Kagaz has helped you a few times, a small card on the home screen asks if you'd like to rate it. Tap "Not now" and it waits; it never asks more than twice.

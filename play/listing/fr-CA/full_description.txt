@@ -1,0 +1,48 @@
+Aucune publicité, aucun abonnement, aucune inscription. Papier est une application gratuite pour numériser un document avec votre cellulaire et en faire un PDF net et facile à lire. Elle lit et crée aussi des codes QR, et copie le texte de vos pages.
+
+📄 NUMÉRISER UN DOCUMENT EN PDF
+• Numérisez vos reçus, factures, baux, feuillets d'impôt, notes de cours, votre CV ou votre permis de conduire
+• Le scanner PDF détecte les bords de la feuille. Vous pouvez ensuite rogner, pivoter et nettoyer les ombres
+• Jusqu'à 50 pages par numérisation
+• Transformez aussi en PDF les photos de votre galerie
+
+✍️ SIGNER ET REMPLIR
+• Dessinez votre signature et placez-la sur la page
+• Ajoutez du texte ou la date pour remplir un formulaire sans l'imprimer
+
+🔒 DES PDF PRÊTS À ENVOYER
+• Protégez votre PDF par un mot de passe avant d'envoyer un relevé bancaire ou un dossier médical
+• Fusionnez plusieurs PDF ou divisez un long document
+• Réduisez la taille du PDF pour l'envoyer par courriel ou par WhatsApp
+• Enregistrez les pages en images JPG
+
+🔤 COPIER LE TEXTE D'UNE PAGE (OCR)
+• Copiez le texte d'un document numérisé au lieu de le retaper
+• Exportez-le vers Word (.docx) pour continuer à le modifier
+• L'application reconnaît le français, l'anglais et les autres langues en alphabet latin, ainsi que le hindi, le chinois, le japonais et le coréen
+• Cherchez un mot pour retrouver le document où il se trouve
+
+🔳 LECTEUR DE CODE QR ET DE CODE À BARRES
+• Lisez un code QR : lien, contact, numéro de téléphone ou réseau Wi-Fi
+• Affichez et copiez le mot de passe Wi-Fi contenu dans le code
+• Lisez les codes à barres des produits
+• Retrouvez dans l'historique les codes déjà lus
+
+➕ CRÉER UN CODE QR
+• Créez un code QR pour un lien, un texte, un numéro de téléphone ou le Wi-Fi du chalet
+• Partagez-le en image ou imprimez-le
+
+⚡ TOUJOURS À PORTÉE DE MAIN
+• Ouvrez le scanner à partir du widget de l'écran d'accueil ou des réglages rapides
+• Sauvegardez tout dans un seul fichier
+
+🛡️ VOS DOCUMENTS RESTENT À VOUS
+• Vous pouvez numériser un document même sans connexion Internet
+• Tout reste sur votre cellulaire, sauf si vous décidez de le partager
+• Aucun compte à créer
+• L'application compte seulement son utilisation de façon anonyme, et vous pouvez désactiver cette option
+
+Le scanner et la reconnaissance de texte utilisent Google ML Kit par l'entremise des services Google Play.
+
+❤️ UNE APPLICATION DE NAVGURUKUL
+Papier est gratuite parce qu'elle est conçue par NavGurukul, un organisme sans but lucratif qui offre une formation gratuite en technologie à des jeunes de familles pauvres en Inde. Pour appuyer sa mission, vous pouvez faire un don à navgurukul.org/donate

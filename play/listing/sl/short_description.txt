@@ -1,0 +1,1 @@
+Skener dokumentov brez oglasov: skeniranje v PDF, podpis, geslo in QR koda

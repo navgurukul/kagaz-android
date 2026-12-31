@@ -1,0 +1,46 @@
+Paperi on asiakirjaskanneri puhelimeen: ei mainoksia, ei tilausta, ei rekisteröitymistä. Skannaa asiakirjat PDF:ksi, kopioi teksti kuvista ja lue QR-koodit. Kaikki on ilmaista, ja paperisi pysyvät omassa puhelimessasi.
+
+📄 SKANNAA ASIAKIRJA PDF:KSI
+• Skannaa puhelimen kameralla laskut, kuitit, sopimukset, todistukset, muistiinpanot tai ajokortti
+• PDF-skanneri tunnistaa paperin reunat automaattisesti
+• Rajaa, käännä ja poista varjot
+• Jopa 50 sivua yhdellä skannauksella samaan PDF-tiedostoon
+• Tee PDF myös gallerian kuvista
+
+✍️ ALLEKIRJOITA JA TÄYTÄ
+• Piirrä allekirjoitus sormella ja sijoita se sivulle, esimerkiksi vuokrasopimukseen
+• Täytä lomakkeita: lisää nimi, päivämäärä tai muuta tekstiä
+
+🗂 MUOKKAA JA JAA PDF-TIEDOSTOJA
+• Suojaa PDF salasanalla ennen kuin lähetät palkkakuitin tai tiliotteen
+• Yhdistä useita skannauksia yhdeksi PDF:ksi tai jaa PDF osiin
+• Pienennä PDF, niin se on helppo lähettää sähköpostilla tai WhatsAppissa
+• Vie Word-tiedostoksi (.docx) tai tallenna sivut JPG-kuvina
+
+🔤 TEKSTINTUNNISTUS (OCR)
+• Kopioi teksti skannauksesta tai kuvasta, niin sitä ei tarvitse kirjoittaa uudelleen
+• Lukee suomea, englantia ja muita latinalaisilla kirjaimilla kirjoitettuja kieliä sekä hindiä, marathia, nepalia, sanskritia, kiinaa, japania ja koreaa
+• Haku löytää sanat myös skannattujen asiakirjojen sisältä
+
+🔳 QR-KOODI- JA VIIVAKOODISKANNERI
+• Skannaa QR-koodi, jossa on linkki, yhteystieto, puhelinnumero tai wifi-verkko
+• Näe QR-koodiin tallennettu wifi-salasana
+• Lue tuotteiden viivakoodit
+• Aiemmat QR-koodit löytyvät historiasta
+
+➕ QR-KOODIN LUOMINEN
+• Tee oma QR-koodi linkille, tekstille, puhelinnumerolle tai vaikkapa mökin wifille
+
+⚡ NOPEASTI KÄDEN ULOTTUVILLA
+• Widget aloitusnäytölle ja painikkeet pika-asetuksiin
+• Varmuuskopioi kaikki yhteen tiedostoon, kätevää, kun vaihdat puhelinta
+
+🔒 ASIAKIRJAT PYSYVÄT SINULLA
+• Skanneri toimii ilman nettiyhteyttä
+• Asiakirjat lähtevät puhelimesta vain, kun itse jaat ne
+• Tiliä ei tarvita, ja nimettömän käyttötilaston voi poistaa käytöstä
+
+Skannaus ja tekstintunnistus käyttävät Google ML Kitiä Google Play Palveluiden kautta.
+
+❤️ TEKIJÄNÄ NAVGURUKUL
+Paperin tekee NavGurukul, voittoa tavoittelematon järjestö, joka tarjoaa köyhien perheiden nuorille Intiassa ilmaista teknologia-alan koulutusta. Siksi sovellus on ilmainen. Jos haluat tukea työtä, voit lahjoittaa osoitteessa navgurukul.org/donate

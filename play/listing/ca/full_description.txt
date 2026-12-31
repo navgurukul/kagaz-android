@@ -1,0 +1,48 @@
+Sense anuncis, sense subscripció i sense registrar-te. Paper és una aplicació gratuïta per escanejar documents amb el mòbil: fas una foto d'un full i tens un PDF net, a punt per enviar. També llegeix i crea codis QR i copia el text de les pàgines.
+
+📄 ESCÀNER PDF AL MÒBIL
+• Escaneja factures, tiquets, nòmines, contractes, apunts, certificats, el DNI o el currículum
+• Les vores del full es detecten automàticament; després pots retallar, girar i netejar les ombres
+• Fins a 50 pàgines en cada escaneig
+• Converteix en PDF les fotos que ja tens a la galeria
+
+✍️ SIGNA I OMPLE FORMULARIS
+• Dibuixa la teva signatura i posa-la a la pàgina
+• Afegeix text o la data per omplir un formulari sense imprimir-lo
+
+🔒 PDF A PUNT PER ENVIAR
+• Protegeix el PDF amb contrasenya abans d'enviar un extracte bancari o un informe mèdic
+• Ajunta diversos PDF o divideix un document llarg
+• Redueix la mida del PDF per enviar-lo per WhatsApp o per correu
+• Desa les pàgines com a imatges JPG
+
+🔤 DE LA FOTO AL TEXT (OCR)
+• Copia el text d'un document escanejat sense haver-lo de tornar a escriure
+• Exporta'l a Word (.docx) i continua editant
+• Reconeix el català, el castellà, l'anglès i altres llengües d'alfabet llatí, a més de l'hindi, el xinès, el japonès i el coreà
+• Busca una paraula i troba el document on surt
+
+🔳 LECTOR DE CODIS QR I CODIS DE BARRES
+• Llegeix codis QR amb enllaços, contactes, telèfons i xarxes wifi
+• Mira i copia la contrasenya del wifi que porta el codi
+• Llegeix els codis de barres dels productes
+• Recupera a l'historial els codis que ja has llegit
+
+➕ CREA UN CODI QR
+• Fes un codi QR amb un enllaç, un text, un telèfon o el wifi de casa
+• Comparteix-lo com a imatge o imprimeix-lo
+
+⚡ SEMPRE A MÀ
+• Obre l'escàner des del giny de la pantalla d'inici o des de la configuració ràpida
+• Fes una còpia de seguretat de tot en un sol fitxer
+
+🛡️ ELS DOCUMENTS SÓN TEUS
+• Pots escanejar documents sense connexió a internet
+• Tot es queda al mòbil, tret que tu ho vulguis compartir
+• No cal crear cap compte
+• L'aplicació només fa recomptes d'ús anònims, i els pots desactivar
+
+L'escàner i el reconeixement de text fan servir Google ML Kit a través dels serveis de Google Play.
+
+❤️ FETA PER NAVGURUKUL
+Paper és gratuïta perquè la fa NavGurukul, una entitat sense ànim de lucre que ofereix formació gratuïta en tecnologia a joves de famílies pobres de l'Índia. Si vols donar-li suport, pots fer un donatiu a navgurukul.org/donate

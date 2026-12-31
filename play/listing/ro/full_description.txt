@@ -1,0 +1,48 @@
+Fără reclame, fără abonament și fără cont. Hârtie este o aplicație gratuită pentru scanare de documente cu telefonul: fotografiezi o foaie și obții un PDF curat, gata de trimis. Este și cititor QR și poate copia textul din pagini.
+
+📄 SCANNER PDF PE TELEFON
+• Scanează facturi, chitanțe, contracte, adeverințe, diplome, notițe, CV-ul sau buletinul
+• Marginile foii sunt detectate automat; apoi poți decupa, roti și curăța umbrele
+• Până la 50 de pagini la o singură scanare
+• Transformă în PDF și pozele din galerie
+
+✍️ SEMNEAZĂ ȘI COMPLETEAZĂ
+• Desenează-ți semnătura și pune-o pe pagină
+• Adaugă text sau data ca să completezi un formular fără să îl tipărești
+
+🔒 PDF-URI GATA DE TRIMIS
+• Pune parolă pe PDF înainte să trimiți un extras de cont sau o analiză medicală
+• Unește mai multe PDF-uri sau împarte un document lung
+• Micșorează PDF-ul pentru WhatsApp sau e-mail
+• Salvează paginile ca imagini JPG
+
+🔤 TEXT DIN POZE (OCR)
+• Copiază textul dintr-un document scanat, fără să îl scrii din nou
+• Exportă în Word (.docx) și editează mai departe
+• Recunoaște româna, engleza și alte limbi cu alfabet latin, plus hindi, chineză, japoneză și coreeană
+• Caută un cuvânt și găsești documentul în care apare
+
+🔳 CITITOR QR ȘI CODURI DE BARE
+• Citește coduri QR cu linkuri, contacte, numere de telefon și rețele Wi-Fi
+• Vezi și copiază parola Wi-Fi din cod
+• Citește codurile de bare de pe produse
+• Găsești în istoric codurile scanate mai demult
+
+➕ CREEAZĂ UN COD QR
+• Fă un cod QR pentru un link, un text, un număr de telefon sau rețeaua Wi-Fi de acasă
+• Trimite-l ca imagine sau tipărește-l
+
+⚡ MEREU LA ÎNDEMÂNĂ
+• Deschide scannerul din widgetul de pe ecranul principal sau din setările rapide
+• Fă o copie de rezervă cu tot ce ai, într-un singur fișier
+
+🛡️ DOCUMENTELE RĂMÂN LA TINE
+• Aplicația de scanare documente merge și fără internet
+• Totul rămâne pe telefonul tău, dacă nu alegi tu să trimiți ceva mai departe
+• Nu trebuie să îți faci cont
+• Aplicația numără doar anonim ce funcții sunt folosite, iar tu poți opri acest lucru
+
+Scanarea și recunoașterea textului folosesc Google ML Kit, prin serviciile Google Play.
+
+❤️ CREATĂ DE NAVGURUKUL
+Hârtie este gratuită pentru că e făcută de NavGurukul, o organizație nonprofit care le oferă tinerilor din familii sărace din India educație gratuită în tehnologie. Dacă vrei să îi sprijini munca, poți dona la navgurukul.org/donate

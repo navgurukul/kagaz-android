@@ -1,0 +1,47 @@
+Paber on dokumendiskanner sinu telefonis: ilma reklaamita, ilma tellimuseta ja ilma registreerimiseta. Skanni dokumendid PDF-iks, kopeeri piltidelt teksti ja loe QR-koode. Kõik on tasuta ning sinu paberid jäävad sinu enda telefoni.
+
+📄 DOKUMENDI SKANNIMINE PDF-IKS
+• Skanni telefoni kaameraga arveid, tšekke, lepinguid, tunnistusi, konspekte või ID-kaarti
+• PDF-skanner leiab paberi servad automaatselt
+• Kärbi, pööra ja eemalda varjud
+• Kuni 50 lehekülge ühe skannimisega samas PDF-failis
+• Tee PDF ka galeriis olevatest fotodest
+
+✍️ ALLKIRJASTA JA TÄIDA
+• Joonista oma allkiri sõrmega ja aseta see lehele, näiteks üürilepingule
+• Täida vorme: lisa nimi, kuupäev või muu tekst
+• Joonistatud allkiri ei asenda digiallkirja
+
+🗂 PDF-FAILIDE TÖÖTLEMINE JA JAGAMINE
+• Kaitse PDF parooliga, enne kui saadad palgalehe või pangakonto väljavõtte
+• Ühenda mitu skannitud dokumenti üheks PDF-iks või jaga PDF osadeks
+• Tee PDF väiksemaks, et seda oleks lihtne saata e-posti või WhatsAppiga
+• Ekspordi Wordi (.docx) või salvesta leheküljed JPG-piltidena
+
+🔤 TEKSTITUVASTUS (OCR)
+• Kopeeri tekst skannitud lehelt või fotolt, selle asemel et see ümber trükkida
+• Loeb eesti, inglise ja teisi ladina tähestikuga keeli ning hindi, marathi, nepali, sanskriti, hiina, jaapani ja korea keelt
+• Otsing leiab sõnad üles ka skannitud dokumentide seest
+
+🔳 QR-KOODI LUGEJA JA RIBAKOODI SKANNER
+• Skanni QR-kood, milles on link, kontakt, telefoninumber või WiFi-võrk
+• Vaata QR-koodis olevat WiFi parooli
+• Loe toodete ribakoode ehk triipkoode
+• Varasemad QR-koodid leiad ajaloost
+
+➕ QR-KOODI TEGEMINE
+• Loo ise QR-kood lingi, teksti, telefoninumbri või külaliste WiFi jaoks
+
+⚡ KIIRELT KÄEPÄRAST
+• Vidin avakuval ja nupud kiirseadetes
+• Varunda kõik ühte faili, see on mugav, kui vahetad telefoni
+
+🔒 SINU DOKUMENDID JÄÄVAD SINULE
+• Skanner töötab ka ilma internetita
+• Dokumendid lahkuvad telefonist ainult siis, kui sa neid ise jagad
+• Kontot pole vaja ja anonüümse kasutusstatistika saab välja lülitada
+
+Skannimine ja tekstituvastus kasutavad Google ML Kiti Google Play teenuste kaudu.
+
+❤️ TEINUD NAVGURUKUL
+Paberi on loonud NavGurukul, mittetulunduslik organisatsioon, mis annab India vaeste perede noortele tasuta tehnoloogiaharidust. Seepärast on ka rakendus tasuta. Kui soovid seda tööd toetada, saad annetada aadressil navgurukul.org/donate

@@ -1,0 +1,46 @@
+Papír je skener dokumentů ve vašem mobilu. Vyfoťte list nebo vyberte fotku z galerie a získáte čisté a vyrovnané PDF. Bez reklam, bez předplatného a bez registrace: všechny funkce jsou zdarma.
+
+📄 Skenovat do PDF můžete i mobilem
+• Okraje papíru se rozpoznají automaticky, ořez můžete upravit ručně
+• Stránky snadno otočíte a odstraníte z nich stíny
+• Až 50 stran v jednom skenu: stačí na smlouvu, zápisky i seminární práci
+• Praktické pro občanku, faktury, účtenky, smlouvy, životopis, potvrzení a školní materiály
+
+✍️ Podepište a vyplňte bez tiskárny
+• Nakreslete podpis prstem a umístěte ho na správné místo na stránce
+• Přidejte text a datum a vyplňte formulář nebo žádost
+• Chraňte PDF heslem, pokud obsahuje osobní údaje
+
+🔳 Čtečka QR kódů a čárových kódů
+• Načte odkazy, kontakty, telefonní čísla a kódy výrobků
+• Zobrazí heslo k Wi-Fi uložené v QR kódu
+• Uchovává historii, takže každý naskenovaný QR kód snadno najdete
+• Vytvoří QR kód pro odkaz, text, telefon nebo síť Wi-Fi
+
+🔍 Rozpoznávání textu (OCR)
+• Zkopírujte text ze skenu, nemusíte ho přepisovat
+• Hledejte slova přímo v naskenovaných dokumentech
+• Rozpozná češtinu, angličtinu a další jazyky psané latinkou, a také hindštinu, čínštinu, japonštinu a korejštinu
+• Uložte dokument ve formátu Word (.docx)
+
+🗂️ Práce s PDF
+• Spojte více PDF do jednoho souboru nebo rozdělte velké PDF na části
+• Zmenšete PDF, aby se dalo snáz poslat přes WhatsApp nebo e-mailem
+• Uložte stránky jako JPG
+
+🔒 Dokumenty zůstávají u vás
+• Skener dokumentů funguje i bez internetu
+• Vše zůstává v mobilu, dokud se sami nerozhodnete něco sdílet
+• Účet nepotřebujete a anonymní statistiky používání můžete vypnout
+• Záloha všeho v jednom souboru
+
+🎒 Kdy se hodí
+Potřebujete kopii potvrzení a nablízku není tiskárna? Otevřete skener dokumentů, vyfoťte papír a PDF hned pošlete. Studenti si mohou zápisky skenovat do PDF a mít je v jednom souboru, v kavárně zase čtečka QR kódů otevře menu a ukáže heslo k Wi-Fi. Skener dokumentů v mobilu máte zkrátka pořád u sebe.
+
+⚡ Vždy po ruce
+Widget na ploše a tlačítka v rychlém nastavení otevřou PDF skener jedním klepnutím.
+
+Aplikace využívá Google ML Kit přes služby Google Play.
+
+❤️ Kdo stojí za aplikací Papír
+Vytvořila ji nezisková organizace NavGurukul, která mladým lidem z chudých rodin v Indii poskytuje bezplatné vzdělání v oblasti technologií. Její práci můžete podpořit darem: navgurukul.org/donate

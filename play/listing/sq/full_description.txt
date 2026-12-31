@@ -1,0 +1,46 @@
+Letër është një skaner dokumentesh për telefonin tuaj. Fotografoni fletën ose zgjidhni një foto nga galeria dhe merrni një PDF të pastër, me faqe të drejta. Pa reklama, pa abonim dhe pa regjistrim: të gjitha funksionet janë falas.
+
+📄 Skaner PDF: nga fotoja te dokumenti i gatshëm
+• Anët e fletës gjenden automatikisht dhe prerjen mund ta rregulloni vetë
+• Rrotulloni faqet dhe hiqni hijet me lehtësi
+• Deri në 50 faqe në një skanim: mjafton për një kontratë, shënime ose detyrë kursi
+• I përshtatshëm për letërnjoftimin, faturat, kontratat, CV-në, vërtetimet, diplomat dhe detyrat e shkollës
+
+✍️ Nënshkruani dhe plotësoni pa printer
+• Vizatoni nënshkrimin me gisht dhe vendoseni aty ku duhet në faqe
+• Shtoni tekst dhe datë për të plotësuar një formular ose një kërkesë
+• Mbrojeni PDF-në me fjalëkalim nëse ka të dhëna personale
+
+🔳 Skaner për kod QR dhe barkod
+• Lexon lidhje, kontakte, numra telefoni dhe kode produktesh
+• Tregon fjalëkalimin e Wi-Fi-t që ndodhet në kodin QR
+• Ruan historikun, që ta gjeni lehtë çdo kod QR të skanuar
+• Krijon kod QR për një lidhje, tekst, numër telefoni ose rrjet Wi-Fi
+
+🔍 Njohja e tekstit (OCR)
+• Kopjoni tekstin nga skanimi, pa e shkruar nga e para
+• Kërkoni fjalë brenda dokumenteve të skanuara
+• Njeh shqipen, anglishten dhe gjuhë të tjera me alfabet latin, si edhe hindishten, kinezishten, japonishten dhe koreanishten
+• Ruajeni dokumentin në formatin Word (.docx)
+
+🗂️ Punë me PDF
+• Bashkoni disa PDF në një skedar ose ndani një PDF të madhe në pjesë
+• Zvogëloni PDF-në për ta dërguar më lehtë në WhatsApp ose me email
+• Ruani faqet si JPG
+
+🔒 Dokumentet mbeten tek ju
+• Skaneri i dokumenteve funksionon edhe pa internet
+• Gjithçka qëndron në telefon, derisa të vendosni vetë ta ndani me dikë
+• Nuk duhet llogari, dhe statistikat anonime të përdorimit mund t’i çaktivizoni
+• Kopje rezervë e gjithçkaje në një skedar të vetëm
+
+🎒 Kur ju hyn në punë
+Ju duhet një kopje e vërtetimit dhe nuk keni printer afër? Hapni këtë skaner dokumentesh, fotografoni letrën dhe dërgojeni menjëherë PDF-në. Studentëve ky skaner PDF u ndihmon t’i mbledhin shënimet në një skedar, kurse në kafene mjafton të skanoni një kod QR për të hapur menynë ose për të parë fjalëkalimin e Wi-Fi-t. Skanimi i dokumenteve bëhet kështu kudo që jeni.
+
+⚡ Gjithmonë pranë
+Me miniaplikacionin në ekranin bazë dhe butonat te cilësimet e shpejta, skanerin e hapni me një prekje.
+
+Aplikacioni përdor Google ML Kit përmes shërbimeve të Google Play.
+
+❤️ Kush e krijoi aplikacionin Letër
+Aplikacionin e ka krijuar NavGurukul, një organizatë jofitimprurëse që u ofron arsim falas në teknologji të rinjve nga familje të varfra në Indi. Punën e saj mund ta mbështetni me një dhurim: navgurukul.org/donate
