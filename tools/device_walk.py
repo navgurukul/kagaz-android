@@ -19,6 +19,14 @@ def adb(*args, check=True):
     return r.stdout
 
 
+def clear_log():
+    """Some Android versions refuse now and then, so it tries a few times. An old line left behind does no harm."""
+    for _ in range(5):
+        if subprocess.run(["adb", "logcat", "-c"], capture_output=True, timeout=120).returncode == 0:
+            return
+        time.sleep(1)
+
+
 def screen():
     """What is on the screen: (words, middle x, middle y)."""
     found = []
@@ -85,7 +93,7 @@ if adb("shell", "getprop", "ro.kernel.qemu").strip() != b"1" and adb("shell", "g
     sys.exit("This is a real phone. The walk deletes what is saved in the app, so it runs on emulators only.")
 adb("uninstall", APP, check=False); adb("install", "-g", app)
 W, H = map(int, re.findall(r"(\d+)x(\d+)", adb("shell", "wm", "size").decode())[-1])
-adb("logcat", "-c")
+clear_log()
 
 adb("shell", "am", "start", "-W", "-n", f"{APP}/{ACTIVITY}")
 tap("Skip", seconds=90)
