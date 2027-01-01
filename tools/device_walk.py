@@ -79,6 +79,13 @@ def write(text):
     adb("shell", "input", "text", text)
 
 
+def hide_keyboard():
+    """Back closes the keyboard, but would leave the page if no keyboard is open."""
+    if b"mInputShown=true" in adb("shell", "dumpsys", "input_method"):
+        adb("shell", "input", "keyevent", "KEYCODE_BACK")
+    time.sleep(1)
+
+
 def keys(*names):
     for name in names:
         adb("shell", "input", "keyevent", f"KEYCODE_{name}")
@@ -97,13 +104,15 @@ clear_log()
 
 adb("shell", "am", "start", "-W", "-n", f"{APP}/{ACTIVITY}")
 tap("Skip", seconds=90)
-find("Documents"); find("Your documents live here"); step("1-home", "first start and the empty document list")
+find("Documents"); find("Let's scan your first page"); step("1-home", "first start and the empty document list")
 tap("QR & barcodes"); find("No scans yet"); step("2-codes", "the QR tab")
 tap("Create your own QR code", scroll=True); tap("Text or link"); write("hello")
-find("hello"); keys("BACK"); find("QR preview", scroll=True); step("3-create", "a QR code made from typed text")
-keys("BACK"); find("No scans yet")
+find("hello"); hide_keyboard()
+adb("shell", "input", "swipe", str(W // 2), str(H * 4 // 10), str(W // 2), str(H * 8 // 10), "300")  # Back to the top of the page.
+find("QR preview"); step("3-create", "a QR code made from typed text")
+tap("Back"); find("No scans yet")
 tap("Settings"); find("Your documents stay on your phone", scroll=True); step("4-settings", "settings")
-keys("BACK"); tap("Documents"); find("Your documents live here")
+keys("BACK"); tap("Documents"); find("Let's scan your first page")
 
 if crashed():
     fail("the app crashed during the walk")
